@@ -1,5 +1,10 @@
 # qualidade-de-testes
 
+[![Testes e painel](https://github.com/Educofseal/qualidade-de-testes/actions/workflows/painel.yml/badge.svg)](https://github.com/Educofseal/qualidade-de-testes/actions/workflows/painel.yml)
+![32 testes](https://img.shields.io/badge/testes-32-2ea44f)
+![Python 3.11 e 3.13](https://img.shields.io/badge/python-3.11%20%7C%203.13-3776AB?logo=python&logoColor=white)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](LICENSE)
+
 **Quanto um indicador de qualidade de testes mente quando ninguém valida o dado?**
 
 Um pipeline em Python e SQL que pega um export bruto de execuções de testes, valida linha por linha, carrega num modelo estrela e calcula os indicadores de cada squad. O painel mostra o número antes e depois de validar.
