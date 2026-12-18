@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qualidade de Testes — o indicador antes e depois de validar</title>
+  <meta name="description" content="Quanto um indicador de qualidade de testes mente quando ninguém valida o dado? Pipeline em Python e SQL, com o painel do antes e depois.">
+  <meta property="og:title" content="Qualidade de Testes — o indicador antes e depois de validar">
+  <meta property="og:description" content="Sem validar, o squad errado parecia o pior. Pipeline em Python e SQL que valida o dado antes de virar indicador.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a78d6'/%3E%3Cpath d='M9 17l5 5 9-11' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="largura">
+      <p class="marca">qualidade-de-testes</p>
+      <a href="https://github.com/Educofseal/qualidade-de-testes" target="_blank" rel="noopener">Código no GitHub</a>
+    </div>
+  </header>
+
+  <main class="largura">
+    <section class="abertura">
+      <p class="sobretitulo" id="periodo"></p>
+      <h1>Quanto um indicador de qualidade mente quando ninguém valida o dado?</h1>
+      <p class="lede" id="manchete"></p>
+
+      <div class="numeros">
+        <div class="numero">
+          <span class="rotulo">Taxa de falha sem validar</span>
+          <strong id="taxaIngenua"></strong>
+          <span class="nota">somando o export do jeito que veio</span>
+        </div>
+        <div class="numero destaque">
+          <span class="rotulo">Taxa de falha validada</span>
+          <strong id="taxaValidada"></strong>
+          <span class="nota" id="taxaDiferenca"></span>
+        </div>
+        <div class="numero">
+          <span class="rotulo">Linhas do export</span>
+          <strong id="linhasBrutas"></strong>
+          <span class="nota" id="linhasDestino"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-comparacao">
+      <div class="bloco-cabeca">
+        <h2 id="t-comparacao">O mesmo squad, antes e depois de validar</h2>
+        <p>Taxa de falha no período inteiro. A distância entre os pontos é o quanto o dado sujo distorcia cada squad.</p>
+      </div>
+      <div class="legenda" aria-hidden="true">
+        <span><i class="ponto ponto-bruto"></i>Sem validar</span>
+        <span><i class="ponto ponto-validado"></i>Validado</span>
+      </div>
+      <div class="grafico" id="g-comparacao"></div>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-mensal">
+      <div class="bloco-cabeca">
+        <h2 id="t-mensal">Taxa de falha por squad, mês a mês</h2>
+        <p>Só dados validados. Passe o mouse (ou o dedo) sobre o gráfico para ver cada mês.</p>
+      </div>
+      <div class="legenda" id="legendaMensal"></div>
+      <div class="grafico" id="g-mensal"></div>
+      <details class="tabela-alt">
+        <summary>Ver os números em tabela</summary>
+        <div id="tabelaMensal"></div>
+      </details>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-tendencia">
+      <div class="bloco-cabeca">
+        <h2 id="t-tendencia">Quem melhorou e quem piorou</h2>
+        <p>Taxa de falha nos 3 primeiros meses contra os 3 últimos. A diferença é em pontos percentuais.</p>
+      </div>
+      <div id="tabelaTendencia"></div>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-regras">
+      <div class="bloco-cabeca">
+        <h2 id="t-regras">O que a validação encontrou</h2>
+        <p>Cada linha do export passa por regras. Só se corrige o que tem uma leitura possível. O resto sai, com o motivo registrado.</p>
+      </div>
+      <div class="legenda" id="legendaRegras"></div>
+      <div class="grafico" id="g-regras"></div>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-carga">
+      <div class="bloco-cabeca">
+        <h2 id="t-carga">Quem carrega os testes em cada squad</h2>
+        <p>Parcela dos casos executados pela pessoa que mais executa. Acima de 60% (linha vermelha, marcado com ⚠), o squad depende de uma pessoa só. Isto não mede falha por pessoa: a falha é do código testado, não de quem rodou o teste.</p>
+      </div>
+      <div class="grafico" id="g-carga"></div>
+    </section>
+
+    <section class="bloco como" aria-labelledby="t-como">
+      <h2 id="t-como">Como foi feito</h2>
+      <ol>
+        <li><b>Export bruto.</b> Um gerador cria 10 meses de execuções de testes de 4 squads, com os problemas de um export real plantados: semana exportada duas vezes, colunas trocadas, datas em dois formatos, nomes de squad escritos de jeitos diferentes.</li>
+        <li><b>Validação em Python (pandas).</b> Dez regras. Cada linha é aceita, corrigida, rejeitada ou removida, e cada decisão fica registrada com a linha do arquivo.</li>
+        <li><b>Modelo estrela em SQLite.</b> Um fato e três dimensões, com <code>CHECK</code> no banco: falha maior que execução não entra nem por engano.</li>
+        <li><b>Indicadores em SQL.</b> Taxa ponderada pelos casos (não média de taxas), tendência por janela e concentração com função de janela.</li>
+        <li><b>Power BI.</b> As mesmas tabelas saem em CSV, com as medidas em DAX equivalentes às consultas SQL.</li>
+      </ol>
+      <p class="aviso">Dados sintéticos, gerados com semente fixa. Os squads e as pessoas são inventados.</p>
+    </section>
+  </main>
+
+  <div id="dica" class="dica" role="status" hidden></div>
+
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

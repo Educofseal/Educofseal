@@ -1,0 +1,1400 @@
+data,squad,suite,responsavel,ambiente,casos_executados,casos_falhos,duracao_min
+2026-01-02,Pagamentos,checkout,Caio,producao,168,13,50.3
+2026-01-02,Pagamentos,boleto,Caio,homologacao,142,22,26.2
+2026-01-02,Cadastro,perfil,Tomás,homologacao,85,3,30.6
+2026-01-02,Cadastro,endereco,Tomás,producao,117,5,36.8
+2026-01-02,Busca,indexacao,Lucas,homologacao,3,128,39.7
+2026-01-02,Busca,filtros,Lucas,homologacao,149,7,41.2
+2026-01-02,Busca,ranking,Lucas,homologacao,111,6,39.9
+2026-01-02,APP MOBILE,android,Gabi,producao,216,12,84.6
+2026-01-05,Pagamentos,checkout,Rafa,homologacao,187,13,46.9
+2026-01-05,Pagamentos,estorno,Rafa,homologacao,41,12,7.9
+2026-01-05,Pagamentos,boleto,Caio,producao,153,10,59.9
+2026-01-05,Busca,indexacao,Lucas,homologacao,205,6,54.6
+2026-01-05,Busca,filtros,Ana,homologacao,174,6,28.1
+2026-01-05,App Mobile,android,Nico,homologacao,202,-11,52.0
+2026-01-05,App Mobile,ios,Gabi,producao,63,7,12.8
+2026-01-06,Pagamentos,estorno,Marina,homologacao,76,9,19.9
+2026-01-06,Pagamentos,boleto,Marina,homologacao,139,13,41.6
+2026-01-06,Busca,indexacao,Lucas,producao,78,1,18.8
+2026-01-06,Busca,filtros,Lucas,homologacao,130,2,51.6
+2026-01-06,App Mobile,android,Gabi,homologacao,61,8,21.9
+2026-01-07,Pagamentos,checkout,Caio,homologacao,55,11,14.1
+2026-01-07,Pagamentos,boleto,Caio,homologacao,183,13,59.8
+2026-01-07,Cadastro,login,Bia,homologacao,105,5,23.1
+2026-01-07,Cadastro,endereco,Bia,homologacao,176,9,53.3
+2026-01-07,Busca,indexacao,Lucas,homologacao,165,5,37.6
+2026-01-07,Busca,filtros,Lucas,homologacao,101,1,23.6
+2026-01-07,Busca,ranking,Ana,homologacao,151,3,47.5
+2026-01-07,App Mobile,android,Iara,producao,125,13,28.1
+2026-01-08,Cadastro,login,Tomás,producao,219,10,41.2
+2026-01-08,Cadastro,endereco,Bia,producao,156,6,32.4
+2026-01-08,Busca,indexacao,Duda,homologacao,47,5,14.6
+2026-01-08,Busca,filtros,Lucas,homologacao,200,3,61.1
+2026-01-08,Busca,ranking,Duda,homologacao,204,4,33.4
+2026-01-08,App Mobile,ios,Gabi,producao,60,5,21.9
+09/01/2026,Pagamentos,checkout,Marina,producao,199,25,39.8
+2026-01-09,Pagamentos,estorno,Marina,producao,100,12,29.8
+2026-01-09,Cadastro,login,Tomás,homologacao,103,6,36.7
+2026-01-09,Cadastro,perfil,Tomás,homologacao,202,9,0
+2026-01-09,Cadastro,endereco,Tomás,homologacao,72,1,13.5
+2026-01-09,Busca,indexacao,Lucas,homologacao,62,2,21.1
+2026-01-09,App Mobile,android,Iara,homologacao,148,10,25.8
+2026-01-09,App Mobile,ios,Nico,homologacao,175,12,49.6
+2026-01-12,Pagamentos,checkout,Rafa,homologacao,85,9,30.1
+2026-01-12,Pagamentos,boleto,Caio,homologacao,70,6,27.5
+2026-01-12,Cadastro,login,Bia,homologacao,133,9,29.5
+2026-01-12,Cadastro,endereco,Bia,homologacao,85,3,13.1
+2026-01-12,Busca,indexacao,Lucas,homologacao,49,3,16.8
+2026-01-12,Busca,filtros,Lucas,homologacao,52,2,12.0
+2026-01-12,Busca,ranking,Lucas,producao,63,0,17.6
+2026-01-12,App Mobile,android,Nico,homologacao,63,6,11.9
+2026-01-12,App Mobile,ios,Nico,producao,41,3,11.4
+2026-01-13,Pagamentos,checkout,Caio,producao,212,26,83.8
+2026-01-13,Pagamentos  ,estorno,Rafa,homologacao,205,23,41.3
+2026-01-13,Cadastro,login,Bia,producao,119,3,34.2
+2026-01-13,Cadastro,perfil,Bia,homologacao,163,3,29.9
+2026-01-13,Cadastro,endereco,Tomás,homologacao,164,4,58.0
+2026-01-13,Busca,indexacao,Lucas,producao,82,1,28.2
+2026-01-13,Busca,ranking,Lucas,homologacao,204,4,39.0
+2026-01-14,Cadastro,login,Bia,homologacao,185,2,56.8
+2026-01-14,Cadastro,endereco,Tomás,producao,46,0,17.8
+2026-01-14,Busca,indexacao,Lucas,homologacao,101,4,33.2
+2026-01-14,Busca,filtros,Lucas,homologacao,90,6,17.2
+2026-01-14,Busca,ranking,Lucas,producao,46,2,11.8
+2026-01-14,App Mobile,android,Nico,homologacao,42,2,13.0
+2026-01-14,App Mobile,ios,Iara,homologacao,125,9,48.0
+2026-01-15,Pagamentos,checkout,Rafa,producao,123,15,45.2
+2026-01-15,Pagamentos,estorno,Marina,homologacao,110,10,22.2
+2026-01-15,Cadastro,login,Bia,homologacao,146,7,24.4
+2026-01-15,Cadastro,perfil,Tomás,homologacao,154,10,0
+2026-01-15,Cadastro,endereco,Bia,homologacao,206,3,38.9
+2026-01-15,Busca,filtros,Ana,producao,78,2,20.7
+2026-01-15,Busca,ranking,Lucas,homologacao,3,76,24.4
+2026-01-15,App Mobile,android,Nico,homologacao,101,6,26.6
+2026-01-15,App Mobile,ios,Gabi,homologacao,109,6,42.3
+2026-01-16,Pagamentos,estorno,Caio,homologacao,191,23,40.5
+2026-01-16,Pagamentos,boleto,Marina,producao,60,5,19.3
+2026-01-16,Cadastro,perfil,Bia,producao,68,6,24.6
+2026-01-16,Busca,indexacao,Lucas,homologacao,212,7,57.3
+2026-01-16,Busca,filtros,Lucas,homologacao,147,6,25.9
+2026-01-16,Busca,ranking,Ana,homologacao,169,0,43.2
+2026-01-16,App Mobile,android,Nico,homologacao,216,12,59.8
+2026-01-16,App Mobile,ios,Nico,homologacao,87,12,27.7
+2026-01-19,Pagamentos,estorno,Caio,homologacao,47,5,8.9
+2026-01-19,Pagamentos,boleto,Caio,homologacao,158,17,46.0
+2026-01-19,Cadastro,perfil,Tomás,homologacao,208,4,63.5
+2026-01-19,Busca,filtros,Ana,homologacao,115,4,41.6
+2026-01-19,App Mobile,android,Iara,homologacao,165,20,53.4
+2026-01-19,App Mobile,ios,Nico,homologacao,212,15,53.2
+2026-01-20,Pagamentos,checkout,Marina,homologacao,72,5,23.2
+2026-01-20,Pagamentos,estorno,Rafa,producao,199,20,58.4
+2026-01-20,Pagamentos,boleto,Caio,homologacao,212,27,77.2
+2026-01-20,Cadastro,login,Bia,producao,216,4,57.8
+2026-01-20,Cadastro,perfil,Tomás,homologacao,152,11,24.2
+2026-01-20,Cadastro,endereco,Bia,homologacao,161,8,48.8
+2026-01-20,Busca,filtros,Lucas,homologacao,131,1,43.9
+2026-01-20,Busca,ranking,Ana,homologacao,82,6,31.7
+2026-01-21,Pagamentos,checkout,Caio,homologacao,79,10,18.1
+2026-01-21, Pagamentos ,boleto,Caio,producao,89,11,26.0
+2026-01-21,Cadastro,perfil,Tomás,homologacao,199,11,58.7
+2026-01-21,Cadastro,endereco,Tomás,homologacao,44,4,13.4
+2026-01-21,Busca,indexacao,Lucas,homologacao,209,8,72.0
+2026-01-21,Busca,ranking,Lucas,homologacao,198,6,31.3
+2026-01-21,App Mobile,android,Gabi,homologacao,120,9,28.6
+2026-01-21,App Mobile,ios,Gabi,producao,150,12,58.5
+2026-01-22,Pagamentos,boleto,Marina,homologacao,78,7,19.6
+2026-01-22,Cadastro,login,Bia,producao,103,5,25.1
+2026-01-22,Cadastro,perfil,Tomás,producao,139,11,33.2
+2026-01-22,Cadastro,endereco,Bia,homologacao,101,5,37.5
+2026-01-22,App Mobile,android,Gabi,homologacao,145,5,47.4
+2026-01-22,App Mobile,ios,Gabi,producao,56,2,19.7
+2026-01-23,Pagamentos,estorno,Marina,homologacao,151,14,44.4
+2026-01-23,Pagamentos,boleto,Rafa,homologacao,216,29,57.4
+2026-01-23,Cadastro,login,Tomás,homologacao,199,5,49.0
+2026-01-23,Cadastro,perfil,Bia,producao,48,2,14.7
+2026-01-23,Cadastro,endereco,Bia,homologacao,132,3,31.6
+2026-01-23,Busca,indexacao,Lucas,producao,103,4,37.1
+2026-01-23,Busca,filtros,Lucas,producao,59,2,13.7
+2026-01-23,Busca,ranking,Lucas,homologacao,44,3,8.6
+2026-01-23,App Mobile,android,Iara,homologacao,100,8,17.9
+2026-01-23,App Mobile,ios,Nico,homologacao,46,3,8.5
+2026-01-26,Pagamentos,checkout,Rafa,homologacao,90,10,32.0
+2026-01-26,Cadastro,login,Bia,homologacao,146,8,24.7
+2026-01-26,Cadastro,endereco,Bia,producao,175,6,63.0
+2026-01-26,Busca,filtros,Lucas,homologacao,119,3,36.2
+2026-01-26,Busca,ranking,Lucas,producao,119,4,36.1
+2026-01-26,App Mobile,android,Gabi,homologacao,141,10,47.1
+2026-01-26,App Mobile,ios,Gabi,homologacao,119,10,46.2
+27/01/2026,Pagamentos,checkout,Caio,homologacao,158,23,24.5
+2026-01-27,Pagamentos,boleto,Caio,homologacao,47,8,18.1
+2026-01-27,Cadastro,login,Tomás,homologacao,220,10,65.6
+2026-01-27,Cadastro,perfil,Tomás,producao,64,2,13.1
+2026-01-27,BUSCA,indexacao,Lucas,homologacao,78,4,22.3
+2026-01-27,Busca,filtros,Lucas,homologacao,205,4,60.2
+2026-01-27,Busca,ranking,Lucas,homologacao,72,0,25.3
+2026-01-28,Pagamentos,checkout,Marina,homologacao,113,9,24.9
+2026-01-28,Pagamentos,boleto,Marina,producao,172,26,32.4
+2026-01-28,Cadastro,perfil,Bia,homologacao,195,9,69.7
+2026-01-28,Cadastro,endereco,Tomás,homologacao,146,12,27.5
+2026-01-28,Busca,indexacao,Ana,homologacao,127,3,26.3
+2026-01-28,Busca,ranking,Lucas,homologacao,4,188,71.7
+2026-01-28,App Mobile,ios,Iara,homologacao,92,11,16.2
+2026-01-29,Pagamentos,checkout,Caio,homologacao,85,11,15.0
+2026-01-29,Pagamentos,estorno,Rafa,homologacao,158,22,48.7
+2026-01-29,Pagamentos,boleto,Marina,homologacao,174,25,58.1
+2026-01-29,Cadastro,login,Tomás,homologacao,173,7,68.4
+2026-01-29,Cadastro,perfil,Bia,homologacao,133,6,39.4
+2026-01-29,Cadastro,endereco,Bia,homologacao,150,5,44.8
+2026-01-29,Busca,indexacao,Lucas,homologacao,149,2,52.3
+29/01/2026,Busca,filtros,Lucas,homologacao,204,13,59.9
+2026-01-29,Busca,ranking,Lucas,homologacao,153,5,59.4
+2026-01-29,App Mobile,ios,Nico,producao,111,9,31.6
+2026-01-30,Pagamentos,estorno,Marina,homologacao,84,6,15.9
+2026-01-30,Pagamentos,boleto,Marina,homologacao,102,11,26.3
+2026-01-30,Cadastro,login,Tomás,homologacao,65,1,19.4
+30/01/2026,Cadastro,perfil,Bia,producao,68,1,22.8
+2026-01-30,Cadastro,endereco,Bia,homologacao,139,6,47.7
+2026-01-30,App Mobile,ios,Nico,homologacao,109,11,32.4
+2026-02-02,Pagamentos,checkout,Caio,homologacao,99,9,33.3
+2026-02-02,Cadastro,login,Bia,homologacao,217,8,78.1
+2026-02-02,Cadastro,endereco,Tomás,producao,164,4,55.0
+2026-02-02, Busca ,indexacao,Lucas,homologacao,142,1,48.6
+2026-02-02,Busca,filtros,Lucas,producao,81,3,31.5
+2026-02-03,pagamentos,checkout,Caio,producao,49,5,17.7
+2026-02-03,Pagamentos,boleto,Rafa,homologacao,66,9,12.7
+2026-02-03,Cadastro,login,Bia,homologacao,201,3,56.7
+2026-02-03,Cadastro,perfil,Bia,homologacao,50,4,15.3
+2026-02-03,Busca,indexacao,Lucas,homologacao,208,6,82.4
+2026-02-03,Busca,filtros,Ana,homologacao,41,4,10.8
+2026-02-03,App Mobile,android,Gabi,homologacao,127,5,25.4
+2026-02-03,App Mobile,ios,Nico,homologacao,137,8,53.4
+2026-02-04,Cadastro,login,Tomás,homologacao,139,6,52.0
+2026-02-04,Busca,indexacao,Duda,producao,80,0,25.9
+2026-02-04,Busca,ranking,Lucas,homologacao,194,7,73.1
+2026-02-04,App Mobile,android,Gabi,homologacao,122,3,35.1
+2026-02-04,App Mobile,ios,Gabi,homologacao,103,8,18.6
+2026-02-05,Pagamentos,estorno,Marina,homologacao,61,6,17.4
+2026-02-05,Cadastro,endereco,Tomás,homologacao,91,2,36.0
+2026-02-05,Busca,indexacao,Lucas,homologacao,219,8,37.3
+2026-02-05,Busca,filtros,Lucas,producao,45,0,8.4
+2026-02-05,App Mobile,android,Iara,homologacao,90,5,31.7
+2026-02-05,App Mobile,ios,Iara,homologacao,86,3,28.5
+2026-02-06,Pagamentos,checkout,Rafa,homologacao,61,5,13.4
+2026-02-06,Pagamentos,boleto,Rafa,homologacao,109,10,34.6
+2026-02-06,Cadastro,login,Bia,homologacao,172,4,42.0
+2026-02-06,Cadastro,perfil,Bia,producao,189,9,54.6
+2026-02-06,Cadastro,endereco,Tomás,homologacao,166,8,42.2
+2026-02-06,Busca,ranking,Lucas,homologacao,159,3,50.7
+2026-02-06,App Mobile,android,Iara,homologacao,112,6,30.9
+2026-02-06,App Mobile,ios,Gabi,homologacao,137,13,38.1
+2026-02-09,Cadastro,login,Tomás,homologacao,96,,35.6
+2026-02-09, Busca ,filtros,Lucas,homologacao,59,1,23.1
+2026-02-09,Busca,ranking,Lucas,producao,183,8,41.9
+2026-02-09,App Mobile,android,Gabi,homologacao,132,2,25.1
+2026-02-09,App Mobile,ios,Nico,homologacao,61,8,15.1
+2026-02-10,Pagamentos,checkout,Rafa,producao,95,12,31.9
+2026-02-10,Pagamentos,boleto,Caio,homologacao,125,18,49.6
+2026-02-10,Cadastro,login,Bia,producao,187,14,28.1
+2026-02-10,Cadastro,perfil,Tomás,homologacao,189,9,42.8
+10/02/2026,Cadastro,endereco,Tomás,homologacao,123,4,46.3
+2026-02-10,Busca,filtros,Lucas,homologacao,148,6,30.6
+2026-02-10,App Mobile,android,Gabi,producao,136,11,46.8
+2026-02-11,Busca,indexacao,Lucas,homologacao,206,5,72.2
+2026-02-11,Busca,ranking,Lucas,producao,99,0,23.9
+2026-02-11,App Mobile,android,Nico,homologacao,211,12,42.0
+2026-02-11,App Mobile,ios,Nico,homologacao,184,17,60.7
+2026-02-12,Pagamentos  ,checkout,Caio,producao,199,16,30.2
+2026-02-12,Pagamentos,estorno,Caio,producao,124,7,40.2
+2026-02-12,Cadastro,login,Bia,homologacao,60,5,15.7
+2026-02-12,Cadastro,endereco,Bia,homologacao,132,6,36.3
+2026-02-12,Busca,indexacao,Lucas,homologacao,176,4,39.0
+2026-02-12,Busca,filtros,Ana,homologacao,119,4,39.1
+2026-02-12,App Mobile,ios,Nico,producao,50,3,13.2
+2026-02-13,Pagamentos,boleto,Marina,homologacao,160,10,61.0
+13/02/2026,Cadastro,login,Tomás,homologacao,179,5,66.5
+2026-02-13,Cadastro,perfil,Tomás,homologacao,128,6,37.5
+2026-02-13,Cadastro,endereco,Tomás,homologacao,145,4,43.6
+2026-02-13,Busca,indexacao,Lucas,homologacao,55,0,19.1
+2026-02-13,Busca,filtros,Lucas,homologacao,207,9,44.6
+2026-02-13,Busca,ranking,Lucas,homologacao,51,2,11.2
+2026-02-13,App Mobile,android,Gabi,homologacao,125,10,25.6
+2026-02-13,App Mobile,ios,Nico,homologacao,111,6,29.8
+2026-02-18,Pagamentos,checkout,Marina,producao,160,28,41.8
+2026-02-18,Pagamentos,estorno,Rafa,producao,220,23,52.6
+2026-02-18,Pagamentos,boleto,Marina,homologacao,68,10,21.5
+2026-02-18,Cadastro,perfil,Tomás,homologacao,156,6,57.3
+18/02/2026,Busca,indexacao,Lucas,homologacao,91,1,20.1
+2026-02-18,Busca,filtros,Lucas,homologacao,75,-5,22.0
+2026-02-18,App Mobile,ios,Gabi,homologacao,97,9,22.8
+2026-02-19,Pagamentos,estorno,Marina,producao,114,12,42.3
+2026-02-19,Cadastro,perfil,Tomás,homologacao,70,2,23.1
+2026-02-19,Busca,filtros,Lucas,producao,188,2,29.1
+19/02/2026,Busca,ranking,Lucas,producao,162,6,28.9
+2026-02-19,App Mobile,ios,Iara,producao,67,6,21.6
+20/02/2026,Pagamentos,checkout,Marina,homologacao,49,5,17.7
+2026-02-20,Pagamentos,estorno,Caio,homologacao,101,12,33.3
+2026-02-20,Pagamentos,boleto,Marina,homologacao,69,4,17.3
+2026-02-20,Cadastro,login,Tomás,homologacao,100,8,32.4
+2026-02-20,Cadastro,endereco,Tomás,homologacao,173,7,40.7
+2026-02-20,Busca,indexacao,Duda,homologacao,130,3,37.9
+2026-02-20,Busca,ranking,Lucas,producao,218,8,41.5
+2026-02-20,App Mobile  ,android,Gabi,producao,85,8,20.1
+2026-02-23,PAGAMENTOS,checkout,Rafa,homologacao,61,8,14.7
+2026-02-23,Pagamentos,estorno,Marina,homologacao,85,9,31.6
+2026-02-23,Pagamentos,boleto,Caio,homologacao,186,17,54.4
+2026-02-23,Cadastro,login,Tomás,homologacao,52,3,11.9
+2026-02-23,Cadastro,perfil,Tomás,homologacao,60,4,23.7
+2026-02-23,Busca,filtros,Lucas,homologacao,103,1,37.2
+2026-02-23,App Mobile,android,Nico,homologacao,198,18,55.0
+2026-02-23,App Mobile,ios,Nico,homologacao,135,15,37.0
+2026-02-24,Pagamentos,checkout,Caio,homologacao,123,7,18.8
+2026-02-24,pagamentos,boleto,Rafa,homologacao,216,22,44.4
+2026-02-24,Cadastro,endereco,Bia,homologacao,81,5,15.8
+2026-02-24,Busca,indexacao,Lucas,producao,74,4,18.5
+2026-02-24,Busca,filtros,Ana,producao,122,4,34.4
+24/02/2026,Busca,ranking,Lucas,homologacao,80,2,23.9
+2026-02-24,App Mobile,android,Iara,homologacao,188,11,43.3
+2026-02-24,App Mobile,ios,Iara,homologacao,190,15,60.5
+2026-02-25,Pagamentos,checkout,Caio,homologacao,86,8,20.6
+2026-02-25,Pagamentos,estorno,Caio,homologacao,171,15,46.5
+2026-02-25,Pagamentos,boleto,Rafa,producao,53,5,14.6
+2026-02-25,Cadastro,login,Tomás,homologacao,135,3,51.3
+2026-02-25,Cadastro,perfil,Tomás,producao,65,1,10.9
+2026-02-25,Cadastro,endereco,Tomás,homologacao,106,2,37.5
+2026-02-25,Busca  ,filtros,Lucas,homologacao,207,8,73.7
+2026-02-25,App Mobile,android,Gabi,homologacao,170,6,38.5
+2026-02-26,Pagamentos,checkout,Rafa,homologacao,113,17,25.5
+2026-02-26,Pagamentos,estorno,Marina,homologacao,123,8,21.7
+2026-02-26,Cadastro,login,Tomás,homologacao,138,7,21.3
+2026-02-26,Cadastro,perfil,Bia,homologacao,199,6,46.6
+2026-02-26,Cadastro,endereco,Bia,homologacao,47,1,14.6
+2026-02-26,Busca,indexacao,Lucas,homologacao,44,3,12.7
+2026-02-26,Busca,ranking,Lucas,homologacao,177,6,65.0
+2026-02-26,App Mobile,ios,Gabi,producao,149,10,39.5
+2026-02-27,Pagamentos,estorno,Marina,homologacao,96,9,28.8
+2026-02-27,Cadastro,login,Tomás,homologacao,87,8,20.5
+2026-02-27,Busca,indexacao,Lucas,homologacao,113,4,38.3
+2026-02-27,Busca,filtros,Lucas,homologacao,40,1,11.8
+2026-02-27,App Mobile,android,Nico,homologacao,170,17,27.5
+2026-02-27,App Mobile,ios,Nico,producao,150,10,56.8
+2026-03-02,Pagamentos,boleto,Caio,homologacao,40,5,9.7
+2026-03-02,Busca,indexacao,Lucas,producao,167,5,45.2
+2026-03-02,App Mobile,ios,Gabi,producao,147,14,33.4
+2026-03-03,Pagamentos,checkout,Caio,homologacao,85,10,27.7
+2026-03-03,Pagamentos,estorno,Marina,homologacao,174,24,67.4
+2026-03-03,Pagamentos  ,boleto,Marina,homologacao,210,20,47.5
+2026-03-03,Cadastro,perfil,Tomás,homologacao,50,3,14.3
+2026-03-03,Cadastro,endereco,Bia,homologacao,120,3,36.5
+2026-03-03,Busca,indexacao,Lucas,homologacao,40,4,12.2
+2026-03-03,Busca,filtros,Lucas,homologacao,120,3,22.1
+2026-03-03,App Mobile,android,Gabi,homologacao,190,24,50.6
+2026-03-03,App Mobile,ios,Nico,homologacao,219,27,69.0
+2026-03-04,Pagamentos,estorno,Marina,homologacao,92,14,16.2
+04/03/2026,Cadastro,login,Bia,producao,89,2,25.6
+2026-03-04,Busca,indexacao,Duda,homologacao,56,2,14.9
+2026-03-04,App Mobile,ios,Nico,homologacao,144,13,47.1
+2026-03-05,Pagamentos,estorno,Caio,producao,162,19,46.0
+2026-03-05,Cadastro,login,Tomás,homologacao,146,7,36.8
+05/03/2026,Busca,indexacao,Lucas,homologacao,194,6,50.1
+2026-03-05,Busca,filtros,Duda,homologacao,202,4,51.1
+2026-03-05,App Mobile,android,Nico,homologacao,132,14,47.6
+2026-03-05,App Mobile,ios,Gabi,homologacao,68,4,20.1
+2026-03-06,Pagamentos,checkout,Marina,homologacao,85,10,0
+2026-03-06,Pagamentos,estorno,Caio,homologacao,150,22,38.6
+2026-03-06,Pagamentos,boleto,Marina,homologacao,170,21,30.6
+2026-03-06,Cadastro,login,Tomás,producao,121,9,26.1
+2026-03-06,Cadastro,perfil,Bia,homologacao,216,8,81.0
+2026-03-06,Cadastro,endereco,Tomás,producao,163,5,35.5
+2026-03-06,Busca,indexacao,Lucas,producao,170,4,63.0
+2026-03-06,App Mobile,android,Gabi,producao,161,16,52.0
+2026-03-06,App Mobile,ios,Nico,producao,113,9,37.0
+2026-03-09,Pagamentos,checkout,Caio,homologacao,81,28,22.3
+2026-03-09,Pagamentos,boleto,Rafa,producao,144,36,47.4
+2026-03-09,Cadastro,perfil,Tomás,homologacao,51,4,19.5
+2026-03-09,Cadastro,endereco,Bia,homologacao,136,3,37.6
+2026-03-09,Busca,indexacao,Lucas,homologacao,129,1,48.4
+2026-03-09,Busca,ranking,Lucas,homologacao,132,4,49.1
+2026-03-09,App Mobile,android,Gabi,homologacao,173,14,45.0
+2026-03-09,App Mobile,ios,Gabi,homologacao,207,22,48.5
+2026-03-10,Pagamentos,estorno,Rafa,homologacao,106,29,32.2
+2026-03-10,Pagamentos,boleto,Rafa,homologacao,106,38,39.0
+2026-03-10,Cadastro,login,Bia,homologacao,130,5,21.9
+2026-03-10,Cadastro,perfil,Tomás,producao,219,10,54.2
+2026-03-10,Cadastro,endereco,Tomás,homologacao,54,4,11.4
+2026-03-10,Busca,indexacao,Lucas,homologacao,69,2,17.5
+2026-03-10,Busca,ranking,Lucas,homologacao,80,4,15.7
+2026-03-10,App Mobile,ios,Iara,homologacao,98,5,28.5
+2026-03-11,Pagamentos,estorno,Marina,homologacao,81,31,22.3
+2026-03-11,Cadastro,perfil,Tomás,homologacao,85,4,19.7
+2026-03-11,Busca,filtros,Lucas,homologacao,203,9,74.8
+2026-03-11,Busca,ranking,Lucas,homologacao,55,1,19.7
+2026-03-11,App Mobile,ios,Iara,homologacao,84,8,20.2
+2026-03-12,Pagamentos,checkout,Rafa,homologacao,180,62,43.7
+2026-03-12,Pagamentos,boleto,Rafa,homologacao,41,7,13.5
+2026-03-12,Cadastro,perfil,Bia,producao,101,2,36.6
+2026-03-12,Busca,indexacao,Lucas,producao,128,3,49.5
+2026-03-12,Busca,ranking,Ana,homologacao,52,0,15.7
+2026-03-13,Pagamentos,checkout,Marina,homologacao,129,49,29.9
+2026-03-13,Pagamentos,estorno,Marina,homologacao,100,38,33.3
+2026-03-13,Cadastro,login,Tomás,homologacao,89,4,24.6
+2026-03-13,Busca,indexacao,Lucas,homologacao,154,7,50.7
+2026-03-13,Busca,filtros,Lucas,homologacao,56,3,14.3
+2026-03-13,App Mobile,android,Nico,producao,68,7,25.3
+2026-03-16,Pagamentos,checkout,Caio,homologacao,190,18,35.3
+2026-03-16,Pagamentos,estorno,Caio,homologacao,109,19,19.7
+2026-03-16,Pagamentos,boleto,Rafa,homologacao,53,9,19.8
+2026-03-16,Cadastro,endereco,Bia,producao,189,4,48.8
+2026-03-16,Busca,indexacao,Lucas,homologacao,159,11,44.1
+2026-03-16,Busca,filtros,Lucas,homologacao,138,7,50.5
+2026-03-16,Busca,ranking,Lucas,homologacao,127,5,35.5
+2026-03-17,Cadastro,login,Tomás,producao,115,4,22.4
+2026-03-17,Cadastro,endereco,Tomás,homologacao,169,5,29.7
+2026-03-17,Busca,indexacao,Ana,homologacao,87,0,15.8
+2026-03-18,Pagamentos,checkout,Marina,homologacao,213,29,43.6
+2026-03-18,Pagamentos,boleto,Rafa,producao,50,8,14.9
+2026-03-18,Cadastro,login,Tomás,homologacao,103,6,39.1
+2026-03-18,Cadastro,endereco,Bia,homologacao,58,5,11.1
+2026-03-18,Busca,filtros,Lucas,homologacao,106,0,17.7
+2026-03-18,APP MOBILE,android,Nico,homologacao,57,4,9.4
+2026-03-18,App Mobile,ios,Nico,homologacao,90,14,31.8
+2026-03-19,Pagamentos,boleto,Marina,homologacao,87,8,17.9
+2026-03-19,Cadastro,login,Bia,homologacao,182,4,43.9
+2026-03-19,Cadastro  ,perfil,Tomás,homologacao,184,4,38.7
+2026-03-19,App Mobile,android,Gabi,producao,206,15,77.4
+2026-03-20,Pagamentos,estorno,Caio,producao,130,21,29.0
+2026-03-20,Cadastro,login,Tomás,producao,190,10,40.3
+2026-03-20,Cadastro,perfil,Tomás,homologacao,200,3,76.4
+2026-03-20,Cadastro,endereco,Tomás,homologacao,107,1,27.1
+2026-03-20,Busca,indexacao,Lucas,producao,206,4,48.6
+2026-03-20,Busca,ranking,Lucas,producao,188,7,31.2
+2026-03-20,App Mobile,android,Nico,homologacao,168,16,49.7
+2026-03-23,Pagamentos,checkout,Marina,producao,171,22,29.0
+2026-03-23,Pagamentos,estorno,Caio,homologacao,52,5,8.9
+2026-03-23,Pagamentos,boleto,Rafa,producao,175,18,35.9
+2026-03-23,Cadastro,login,Tomás,homologacao,170,7,40.9
+2026-03-23,Cadastro,endereco,Tomás,producao,51,8,17.4
+2026-03-23,App Mobile,android,Iara,homologacao,197,17,37.1
+2026-03-23,App Mobile,ios,Nico,homologacao,68,5,22.8
+2026-03-24,Pagamentos,estorno,Caio,homologacao,113,16,35.4
+24/03/2026,Pagamentos,boleto,Caio,homologacao,49,3,12.4
+2026-03-24,Cadastro,perfil,Tomás,homologacao,112,1,37.7
+2026-03-24,Cadastro,endereco,Tomás,homologacao,162,7,34.3
+2026-03-24,Busca,filtros,Ana,homologacao,101,2,23.5
+2026-03-24,Busca,ranking,Lucas,homologacao,137,7,48.7
+2026-03-24,App Mobile,ios,Gabi,homologacao,193,10,35.6
+2026-03-25,Pagamentos,estorno,Rafa,homologacao,126,13,37.4
+2026-03-25,Pagamentos,boleto,Marina,homologacao,173,30,58.1
+2026-03-25,Cadastro,perfil,Bia,producao,145,4,30.8
+2026-03-25,Cadastro,endereco,Bia,producao,171,10,32.2
+2026-03-25,Busca,ranking,Lucas,homologacao,193,7,39.1
+2026-03-25,App Mobile,ios,Gabi,producao,104,6,36.7
+2026-03-26,Pagamentos,estorno,Rafa,homologacao,128,14,46.9
+2026-03-26,Cadastro,login,Tomás,homologacao,48,3,11.9
+2026-03-26,Cadastro,endereco,Bia,producao,178,1,48.6
+2026-03-26,Busca,indexacao,Lucas,producao,186,5,33.3
+2026-03-26,Busca,ranking,Lucas,producao,113,4,32.9
+2026-03-26,App Mobile,android,Nico,homologacao,216,16,76.7
+2026-03-26,App Mobile,ios,Nico,homologacao,155,8,55.7
+2026-03-27,Cadastro,endereco,Bia,homologacao,191,3,62.4
+2026-03-27,Busca,filtros,Lucas,homologacao,211,9,82.5
+2026-03-27,App Mobile,ios,Nico,homologacao,165,15,25.9
+2026-03-30,Pagamentos,checkout,Marina,homologacao,71,6,28.3
+2026-03-30,Pagamentos,boleto,Rafa,homologacao,168,16,37.6
+2026-03-30,Cadastro,login,Bia,homologacao,164,10,51.8
+2026-03-30,App Mobile,ios,Gabi,homologacao,58,8,16.1
+2026-03-31,Cadastro,perfil,Tomás,homologacao,81,1,13.5
+2026-03-31,Cadastro,endereco,Bia,homologacao,199,5,42.7
+2026-03-31,Busca,indexacao,Duda,homologacao,58,1,9.4
+2026-03-31,Busca,ranking,Duda,homologacao,78,2,22.1
+2026-03-31,App Mobile,android,Gabi,producao,204,11,33.0
+2026-04-01,Pagamentos,checkout,Marina,homologacao,56,8,16.6
+2026-04-01,Pagamentos,boleto,Marina,homologacao,93,11,19.4
+2026-04-01,Cadastro,login,Tomás,homologacao,180,6,45.8
+2026-04-01,Cadastro,perfil,Bia,homologacao,58,5,0
+2026-04-01,Busca,indexacao,Lucas,homologacao,45,0,10.0
+31/02/2026,Busca,ranking,Lucas,homologacao,104,2,39.9
+2026-04-01,App Mobile,android,Iara,producao,215,19,81.7
+2026-04-01,App Mobile,ios,Nico,homologacao,169,11,26.9
+2026-04-02,Pagamentos,estorno,Caio,homologacao,172,15,37.8
+2026-04-02,Cadastro,login,Bia,homologacao,82,3,27.6
+2026-04-02,Busca,indexacao,Lucas,homologacao,47,1,13.2
+2026-04-02,Busca,ranking,Ana,homologacao,142,1,52.8
+2026-04-02,App Mobile,android,Nico,homologacao,78,4,20.5
+2026-04-02,App Mobile,ios,Iara,homologacao,74,6,16.7
+2026-04-06,Pagamentos,checkout,Marina,homologacao,44,6,16.5
+2026-04-06,Pagamentos,estorno,Marina,homologacao,165,14,29.5
+2026-04-06,Pagamentos,boleto,Caio,homologacao,140,10,31.7
+2026-04-06,Cadastro,login,Bia,homologacao,211,9,64.9
+2026-04-06,Cadastro,perfil,Tomás,homologacao,153,3,25.1
+2026-04-06,Busca,indexacao,Lucas,homologacao,49,2,8.5
+2026-04-06,Busca,filtros,Lucas,producao,186,6,29.2
+2026-04-07,Pagamentos,checkout,Rafa,producao,136,11,44.5
+2026-04-07,Pagamentos,boleto,Rafa,homologacao,213,16,68.3
+2026-04-07,Cadastro,login,Bia,homologacao,139,2,43.0
+2026-04-07,Busca,ranking,Duda,producao,63,1,24.1
+2026-04-08, Pagamentos ,checkout,Marina,producao,126,12,20.4
+2026-04-08,Pagamentos,estorno,Caio,homologacao,105,11,21.2
+2026-04-08,Pagamentos,boleto,Marina,producao,93,8,31.7
+2026-04-08,Cadastro,perfil,Tomás,homologacao,127,7,45.9
+2026-04-08,Busca,indexacao,Lucas,homologacao,81,2,22.1
+2026-04-08,Busca,filtros,Lucas,homologacao,61,3,22.1
+2026-04-08,Busca,ranking,Ana,producao,199,5,47.7
+2026-04-08,App Mobile,android,Nico,homologacao,68,4,21.8
+2026-04-09,Pagamentos,checkout,Caio,homologacao,173,17,47.8
+2026-04-09,Pagamentos,estorno,Rafa,producao,54,2,9.4
+2026-04-09,Cadastro,login,Bia,producao,197,5,65.8
+2026-04-09,Cadastro,perfil,Tomás,producao,171,10,48.3
+2026-04-09,Busca,indexacao,Lucas,homologacao,138,5,25.8
+2026-04-09,Busca,ranking,Ana,homologacao,164,6,64.5
+09/04/2026,App Mobile,android,Nico,homologacao,77,0,30.1
+2026-04-10,,estorno,Marina,producao,208,18,52.1
+2026-04-10,Pagamentos,boleto,Caio,homologacao,76,4,21.0
+2026-04-10,Cadastro,perfil,Tomás,homologacao,120,4,20.5
+2026-04-10,Busca,indexacao,Ana,producao,3,63,19.9
+2026-04-10,Busca,ranking,Ana,homologacao,152,10,26.0
+2026-04-10,App Mobile,android,Iara,homologacao,109,5,29.9
+2026-04-10,App Mobile,ios,Iara,homologacao,66,2,15.1
+2026-04-13,Pagamentos,checkout,Rafa,homologacao,97,10,23.8
+2026-04-13,Pagamentos,estorno,Caio,homologacao,164,12,63.1
+2026-04-13,Pagamentos,boleto,Rafa,homologacao,115,10,43.3
+2026-04-13,Cadastro,perfil,Bia,homologacao,59,4,19.0
+2026-04-13,Cadastro,endereco,Bia,homologacao,143,3,29.5
+2026-04-13,Busca,filtros,Lucas,homologacao,162,4,24.3
+2026-04-13,Busca,ranking,Lucas,producao,43,3,17.1
+2026-04-13,App Mobile,ios,Gabi,homologacao,149,14,0
+2026-04-14,Pagamentos,checkout,Rafa,homologacao,53,4,20.5
+2026-04-14,Pagamentos,estorno,Rafa,homologacao,172,15,55.1
+2026-04-14,Pagamentos,boleto,Marina,homologacao,111,12,21.2
+2026-04-14,Cadastro,login,Tomás,homologacao,109,6,42.2
+2026-04-14,Busca,filtros,Lucas,homologacao,104,2,23.9
+2026-04-14, App Mobile ,android,Iara,producao,79,6,20.7
+2026-04-14,App Mobile,ios,Nico,homologacao,71,3,23.0
+2026-04-15,Busca,indexacao,Lucas,homologacao,85,0,15.3
+2026-04-15,Busca,filtros,Lucas,homologacao,75,2,25.7
+2026-04-15,Busca,ranking,Lucas,homologacao,133,1,43.7
+2026-04-15,App Mobile,android,Gabi,producao,155,14,30.3
+2026-04-16,Pagamentos,checkout,Caio,homologacao,189,16,69.1
+2026-04-16,Cadastro,login,Tomás,homologacao,52,3,11.9
+2026-04-16,Cadastro,perfil,Bia,homologacao,100,5,25.6
+2026-04-16,Cadastro,endereco,Bia,producao,204,11,56.9
+2026-04-16,Busca,indexacao,Lucas,producao,9,169,52.3
+2026-04-16,Busca,filtros,Ana,homologacao,212,4,83.0
+2026-04-16,Busca,ranking,Lucas,homologacao,101,0,24.0
+2026-04-17, Pagamentos ,checkout,Caio,homologacao,93,7,19.9
+2026-04-17,Pagamentos,estorno,Rafa,producao,105,11,19.6
+2026-04-17,Cadastro  ,login,Tomás,producao,50,2,9.8
+2026-04-17,Cadastro,perfil,Tomás,homologacao,112,1,42.6
+17/04/2026,App Mobile,ios,Iara,homologacao,133,11,48.9
+2026-04-20,Pagamentos,boleto,Caio,producao,142,19,52.7
+2026-04-20,Cadastro,login,Bia,homologacao,70,5,13.0
+2026-04-20,Cadastro,endereco,Tomás,homologacao,174,9,54.7
+2026-04-20,Busca,filtros,Lucas,homologacao,51,2,15.0
+2026-04-20,Busca,ranking,Ana,homologacao,218,9,40.8
+2026-04-20,App Mobile,android,Iara,homologacao,47,2,18.2
+2026-04-20,App Mobile,ios,Nico,producao,69,9,14.6
+2026-04-22,Pagamentos,checkout,Caio,homologacao,121,4,41.5
+2026-04-22,Pagamentos,estorno,Rafa,producao,126,5,35.1
+2026-04-22,Squad Teste,perfil,Bia,homologacao,186,9,32.1
+2026-04-22,Busca,ranking,Lucas,homologacao,64,3,14.2
+2026-04-22,App Mobile,ios,Nico,producao,165,8,29.1
+2026-04-23,Pagamentos,estorno,Rafa,homologacao,75,6,19.7
+2026-04-23,Pagamentos,boleto,Marina,homologacao,159,18,26.6
+2026-04-23,Cadastro,perfil,Tomás,homologacao,77,1,20.2
+2026-04-23,Cadastro,endereco,Tomás,homologacao,82,5,28.3
+2026-04-23,Busca,indexacao,Lucas,homologacao,82,5,24.0
+2026-04-23,Busca,ranking,Lucas,homologacao,215,7,53.6
+2026-04-23,App Mobile,android,Gabi,homologacao,220,15,73.6
+2026-04-24,Pagamentos,estorno,Marina,homologacao,98,5,15.5
+2026-04-24,Cadastro,login,Tomás,producao,43,5,11.6
+2026-04-24,Cadastro,endereco,Tomás,homologacao,116,8,19.1
+2026-04-27,Pagamentos,checkout,Marina,homologacao,154,19,37.9
+2026-04-27,Pagamentos,boleto,Rafa,producao,182,15,69.2
+2026-04-27,Cadastro,login,Bia,homologacao,170,7,47.3
+2026-04-27,Cadastro,perfil,Bia,homologacao,202,6,60.6
+2026-04-27,Cadastro,endereco,Tomás,producao,84,6,22.1
+2026-04-27,Busca,indexacao,Lucas,homologacao,213,5,42.9
+2026-04-27,Busca,filtros,Lucas,homologacao,177,9,66.0
+2026-04-27,Busca,ranking,Duda,producao,189,3,31.0
+2026-04-27,App Mobile,android,Nico,homologacao,70,2,24.4
+2026-04-28,Pagamentos,checkout,Rafa,homologacao,215,14,64.2
+2026-04-28,Cadastro,perfil,Bia,producao,169,9,55.6
+2026-04-28,Cadastro,endereco,Bia,homologacao,100,4,32.2
+2026-04-28,Busca,indexacao,Lucas,homologacao,71,0,28.1
+2026-04-28,Busca,filtros,Duda,producao,53,4,16.1
+2026-04-28,Busca,ranking,Lucas,homologacao,160,3,55.6
+2026-04-28,App Mobile,android,Iara,producao,71,7,13.9
+2026-04-29,Pagamentos,checkout,Marina,homologacao,172,17,34.4
+2026-04-29,Pagamentos,boleto,Marina,homologacao,179,-18,58.8
+2026-04-29,Cadastro,login,Tomás,homologacao,113,2,27.9
+2026-04-29,Cadastro,perfil,Bia,producao,92,1,34.7
+2026-04-29,Busca,ranking,Lucas,homologacao,160,8,46.5
+2026-04-29,App Mobile,android,Nico,homologacao,116,7,21.0
+2026-04-29,App Mobile,ios,Nico,homologacao,91,2,33.6
+2026-04-30,Pagamentos,estorno,Rafa,homologacao,162,17,41.2
+2026-04-30,Pagamentos,boleto,Marina,producao,207,20,46.8
+2026-04-30,Cadastro,login,Bia,homologacao,48,2,15.5
+2026-04-30,Cadastro,perfil,Bia,producao,218,11,86.3
+2026-04-30,Busca,ranking,Lucas,producao,63,2,10.7
+2026-04-30,App Mobile  ,android,Nico,homologacao,158,10,36.7
+2026-04-30,App Mobile,ios,Nico,producao,168,16,37.8
+2026-05-04,Pagamentos,checkout,Rafa,homologacao,61,4,10.6
+2026-05-04,Pagamentos,estorno,Marina,producao,65,5,23.0
+2026-05-04,Cadastro,login,Tomás,homologacao,70,1,25.6
+04/05/2026,Cadastro,endereco,Bia,producao,90,2,20.7
+2026-05-04,Busca,ranking,Lucas,producao,62,1,19.5
+2026-05-04,App Mobile,android,Iara,homologacao,182,13,56.3
+2026-05-05,Pagamentos,checkout,Marina,homologacao,77,10,19.2
+2026-05-05,Cadastro,login,Tomás,homologacao,202,7,73.0
+2026-05-05,Cadastro,perfil,Bia,producao,180,6,30.0
+2026-05-05,Cadastro,endereco,Tomás,homologacao,75,5,21.0
+2026-05-05,Busca,indexacao,Lucas,producao,125,4,49.5
+2026-05-05,Busca,filtros,Lucas,homologacao,165,1,60.0
+2026-05-06,Pagamentos,estorno,Marina,producao,196,12,64.9
+2026-05-06,Pagamentos,boleto,Rafa,homologacao,193,11,52.3
+2026-05-06,Cadastro,login,Tomás,producao,106,4,36.1
+2026-05-06,Cadastro,perfil,Bia,homologacao,216,6,80.9
+2026-05-06,Busca,indexacao,Lucas,homologacao,3,64,17.1
+2026-05-06,busca,filtros,Lucas,producao,184,9,59.1
+2026-05-06,Busca,ranking,Ana,homologacao,211,6,42.7
+2026-05-06,App Mobile,android,Nico,homologacao,106,9,37.1
+07/05/2026,Pagamentos,checkout,Caio,homologacao,168,11,25.7
+2026-05-07,Pagamentos,estorno,Caio,homologacao,61,5,22.7
+2026-05-07,Cadastro,login,Tomás,producao,152,7,59.8
+2026-05-07,App Mobile,ios,Gabi,producao,149,10,34.0
+2026-05-08,Pagamentos,checkout,Rafa,producao,184,11,36.7
+2026-05-08,Pagamentos,estorno,Rafa,homologacao,171,14,36.9
+2026-05-08,Pagamentos,boleto,Rafa,producao,145,12,36.4
+2026-05-08,Cadastro,endereco,Tomás,homologacao,55,3,11.6
+2026-05-08,Busca,indexacao,Lucas,homologacao,132,4,35.0
+2026-05-08,Busca,filtros,Lucas,homologacao,199,8,39.2
+2026-05-08,App Mobile,android,Nico,homologacao,202,19,45.9
+2026-05-11,Pagamentos  ,estorno,Rafa,homologacao,100,7,29.4
+2026-05-11,Cadastro,endereco,Bia,homologacao,138,4,35.4
+2026-05-11,Busca,indexacao,Lucas,producao,103,2,30.2
+2026-05-11,Busca,filtros,Lucas,producao,136,9,40.5
+2026-05-11,Busca,ranking,Ana,homologacao,41,0,8.3
+2026-05-11,App Mobile,android,Gabi,homologacao,144,13,42.1
+2026-05-11,App Mobile,ios,Gabi,homologacao,41,1,10.5
+2026-05-12,Cadastro,login,Tomás,homologacao,103,5,33.4
+2026-05-12,Cadastro,perfil,Tomás,homologacao,51,1,11.5
+2026-05-12,Cadastro,endereco,Bia,homologacao,102,5,39.5
+2026-05-12,Busca,ranking,Ana,homologacao,200,9,65.6
+2026-05-13,Pagamentos,checkout,Marina,homologacao,114,6,17.4
+2026-05-13,Pagamentos,boleto,Marina,producao,192,16,29.1
+2026-05-13,Cadastro,login,Bia,producao,150,9,59.2
+2026-05-13,Cadastro,perfil,Bia,homologacao,162,9,33.8
+2026-05-13,Cadastro,endereco,Bia,homologacao,93,1,18.3
+2026-05-13,Busca,indexacao,Lucas,producao,136,5,50.8
+2026-05-13,Busca,ranking,Ana,homologacao,218,5,76.5
+2026-05-13,App Mobile,android,Gabi,producao,71,4,20.2
+2026-05-13,App Mobile,ios,Nico,homologacao,190,18,73.3
+2026-05-14,Pagamentos,checkout,Marina,homologacao,201,10,69.4
+2026-05-14,Pagamentos,estorno,Caio,producao,144,6,24.8
+2026-05-14,Cadastro,login,Tomás,homologacao,190,9,69.1
+2026-05-14,Cadastro,perfil,Bia,homologacao,41,1,9.9
+2026-05-14,Busca,indexacao,Duda,homologacao,136,0,32.6
+2026-05-14,Busca,filtros,Lucas,homologacao,92,5,18.9
+2026-05-14,App Mobile,android,Iara,homologacao,71,7,14.4
+2026-05-14,app mobile,ios,Nico,homologacao,112,14,18.5
+2026-05-15,Pagamentos,checkout,Rafa,homologacao,104,8,26.0
+2026-05-15,Pagamentos,estorno,Rafa,producao,211,16,41.5
+2026-05-15,Pagamentos,boleto,Rafa,homologacao,66,7,19.0
+2026-05-15,Cadastro,login,Tomás,homologacao,92,3,30.2
+2026-05-15,Cadastro,perfil,Tomás,homologacao,220,10,49.0
+2026-05-15,Busca,indexacao,Lucas,homologacao,102,3,20.5
+2026-05-15,App Mobile,android,Nico,homologacao,188,16,50.5
+2026-05-15,App Mobile,ios,Gabi,homologacao,218,18,42.6
+2026-05-18,Pagamentos,checkout,Caio,producao,50,5,9.5
+2026-05-18,Cadastro,endereco,Tomás,producao,94,3,34.6
+2026-05-18,Busca,indexacao,Lucas,homologacao,212,8,81.0
+2026-05-18,Busca,ranking,Duda,homologacao,114,1,29.2
+2026-05-18,App Mobile,ios,Iara,homologacao,200,21,75.5
+2026-05-19,Pagamentos,checkout,Caio,homologacao,155,11,51.4
+2026-05-19,Pagamentos,estorno,Marina,homologacao,183,10,68.9
+19/05/2026,Pagamentos,boleto,Caio,producao,197,24,46.5
+2026-05-19,Cadastro,login,Bia,homologacao,76,2,17.3
+2026-05-19,Cadastro,perfil,Bia,homologacao,114,4,23.8
+2026-05-19,CADASTRO,endereco,Tomás,homologacao,213,6,60.5
+2026-05-19,Busca,indexacao,Lucas,producao,138,4,44.4
+2026-05-19,App Mobile,android,Nico,producao,164,11,50.9
+2026-05-20,Pagamentos,checkout,Marina,homologacao,177,7,64.0
+2026-05-20,Pagamentos,boleto,Rafa,homologacao,220,19,86.7
+2026-05-20,Cadastro,login,Bia,producao,189,13,48.6
+2026-05-20,Cadastro,endereco,Tomás,producao,87,5,32.3
+2026-05-20,Busca,filtros,Lucas,homologacao,119,5,40.8
+2026-05-20,Busca,ranking,Lucas,producao,143,3,33.4
+2026-05-20,App Mobile,ios,Nico,homologacao,43,5,11.2
+2026-05-21,Cadastro,login,Tomás,homologacao,137,11,23.5
+2026-05-21,busca,filtros,Lucas,producao,40,2,15.3
+2026-05-21,busca,ranking,Lucas,homologacao,117,4,27.4
+2026-05-21,App Mobile,ios,Gabi,homologacao,44,4,10.0
+2026-05-22,Pagamentos,estorno,Marina,producao,166,17,29.3
+2026-05-22,Cadastro,login,Tomás,producao,211,16,44.1
+2026-05-22,Cadastro,perfil,Tomás,homologacao,114,6,26.1
+2026-05-22,Cadastro,endereco,Tomás,homologacao,156,8,37.5
+2026-05-22,Busca,filtros,Ana,homologacao,59,3,23.1
+2026-05-22,BUSCA,ranking,Lucas,homologacao,137,4,38.7
+2026-05-22,App Mobile,android,Iara,homologacao,210,22,52.6
+2026-05-22,App Mobile,ios,Nico,homologacao,220,17,80.9
+2026-05-25,Pagamentos,checkout,Caio,homologacao,163,9,44.9
+2026-05-25,Pagamentos,estorno,Rafa,homologacao,94,9,37.0
+2026-05-25,Busca,indexacao,Lucas,homologacao,53,3,14.6
+2026-05-25,Busca,filtros,Lucas,homologacao,3,43,16.7
+25/05/2026,App Mobile,ios,Gabi,homologacao,85,7,18.0
+2026-05-26,Pagamentos,estorno,Rafa,homologacao,162,15,42.0
+2026-05-26, Pagamentos ,boleto,Caio,homologacao,116,5,19.6
+2026-05-26,Cadastro,login,Tomás,producao,115,4,21.9
+2026-05-26,Cadastro,perfil,Bia,homologacao,139,10,35.5
+2026-05-26,Busca,indexacao,Lucas,homologacao,46,1,13.7
+2026-05-26,Busca,filtros,Lucas,producao,72,0,14.8
+2026-05-26,App Mobile,ios,Iara,homologacao,199,16,75.4
+2026-05-27,Pagamentos,boleto,Caio,homologacao,102,11,35.8
+2026-05-27,Cadastro,login,Tomás,homologacao,91,5,15.3
+2026-05-27,Busca,filtros,Lucas,homologacao,4,147,58.6
+2026-05-27,App Mobile,android,Gabi,homologacao,50,2,10.5
+2026-05-27,App Mobile,ios,Nico,homologacao,99,10,34.5
+28/05/2026,Pagamentos,checkout,Marina,homologacao,190,13,58.1
+2026-05-28,Pagamentos,estorno,Caio,homologacao,64,2,10.4
+2026-05-28,Cadastro,login,Tomás,homologacao,135,11,25.3
+2026-05-28,Cadastro,endereco,Bia,homologacao,77,6,22.7
+2026-05-28,Busca,indexacao,Lucas,homologacao,89,4,18.9
+2026-05-28,Busca,filtros,Lucas,homologacao,140,1,46.1
+2026-05-28,Busca,ranking,Lucas,producao,211,6,56.9
+2026-05-28,App Mobile,android,Gabi,homologacao,90,3,27.7
+2026-05-28,App Mobile,ios,Gabi,homologacao,119,17,19.5
+2026-05-29,Pagamentos,boleto,Marina,producao,68,12,20.2
+2026-05-29,Cadastro,endereco,Bia,homologacao,59,5,19.4
+2026-05-29,Busca,indexacao,Duda,homologacao,4,109,26.5
+2026-05-29,App Mobile,android,Nico,homologacao,115,10,44.2
+2026-05-29,App Mobile,ios,Gabi,homologacao,99,6,19.0
+2026-06-01,Pagamentos,checkout,Rafa,homologacao,60,5,9.2
+2026-06-01,Pagamentos,estorno,Rafa,producao,184,6,29.8
+2026-06-01,Cadastro,login,Tomás,homologacao,207,5,66.0
+2026-06-01,Cadastro,perfil,Tomás,homologacao,57,2,20.7
+2026-06-01,Cadastro,endereco,Bia,producao,160,7,38.3
+2026-06-01,Busca,ranking,Ana,homologacao,176,7,54.6
+2026-06-01,App Mobile,android,Nico,homologacao,180,24,38.4
+2026-06-01,App Mobile,ios,Iara,homologacao,147,10,27.8
+2026-06-02,Pagamentos,checkout,Marina,homologacao,138,12,33.1
+2026-06-02,Pagamentos,estorno,Marina,homologacao,68,3,13.6
+2026-06-02,Pagamentos,boleto,Marina,producao,143,10,51.2
+2026-06-02,Cadastro,login,Bia,producao,123,7,30.8
+02/06/2026,Cadastro,perfil,Tomás,producao,218,13,43.5
+2026-06-02,Busca,indexacao,Ana,homologacao,92,3,25.0
+2026-06-02,Busca,filtros,Lucas,homologacao,155,3,43.0
+2026-06-02,Busca,ranking,Lucas,homologacao,204,10,37.6
+2026-06-02,App Mobile,ios,Gabi,homologacao,116,9,25.8
+2026-06-03,Pagamentos,checkout,Rafa,homologacao,46,0,12.7
+2026-06-03,Pagamentos,estorno,Marina,homologacao,53,3,9.4
+2026-06-03,Cadastro,login,Tomás,homologacao,179,5,40.7
+2026-06-03,Cadastro,endereco,Tomás,producao,211,11,40.6
+2026-06-03,Busca,indexacao,Lucas,homologacao,80,2,12.2
+2026-06-03,App Mobile,android,Gabi,producao,77,7,17.3
+2026-06-03,App Mobile,ios,Gabi,homologacao,46,10,17.8
+2026-06-05,Pagamentos,checkout,Marina,producao,96,8,20.9
+2026-06-05,Pagamentos,estorno,Caio,homologacao,105,11,39.8
+2026-06-05,Cadastro,login,Bia,producao,128,4,45.1
+2026-06-05,Busca,indexacao,Lucas,producao,176,8,44.9
+2026-06-05,Busca,filtros,Lucas,homologacao,70,3,12.6
+2026-06-05,Busca,ranking,Duda,homologacao,208,5,64.1
+2026-06-05,App Mobile,android,Gabi,homologacao,73,9,13.0
+2026-06-08,Pagamentos,boleto,Rafa,homologacao,51,1,19.9
+2026-06-08, Cadastro ,perfil,Bia,producao,170,5,39.9
+2026-06-08,Cadastro,endereco,Bia,homologacao,83,5,24.9
+2026-06-08,Busca,indexacao,Lucas,homologacao,114,6,38.1
+2026-06-08,Busca,filtros,Lucas,producao,79,6,13.0
+2026-06-08,Busca,ranking,Lucas,homologacao,106,3,22.8
+08/06/2026,App Mobile,android,Gabi,producao,163,16,51.1
+2026-06-08,App Mobile,ios,Nico,homologacao,77,9,23.4
+09/06/2026,Pagamentos,boleto,Caio,producao,50,7,17.8
+2026-06-09,cadastro,perfil,Tomás,producao,191,7,39.0
+2026-06-09,cadastro,endereco,Bia,homologacao,214,7,81.2
+2026-06-09,Busca,indexacao,Lucas,homologacao,76,3,18.9
+2026-06-09,Busca,filtros,Lucas,homologacao,155,7,42.2
+2026-06-09,Busca,ranking,Lucas,homologacao,125,6,45.7
+2026-06-09,App Mobile,android,Iara,homologacao,160,16,44.7
+2026-06-10,Pagamentos,checkout,Marina,homologacao,172,10,27.8
+10/06/2026,Pagamentos,estorno,Marina,homologacao,66,6,23.1
+2026-06-10,Pagamentos,boleto,Rafa,homologacao,189,13,74.1
+2026-06-10,Cadastro,login,Tomás,homologacao,144,2,33.3
+2026-06-10,Cadastro,perfil,Bia,homologacao,78,0,25.3
+2026-06-10,Cadastro,endereco,Bia,producao,67,2,14.3
+2026-06-10,Busca,indexacao,Lucas,homologacao,77,1,18.2
+2026-06-10,Busca,ranking,Ana,homologacao,55,1,20.6
+2026-06-10,App Mobile,android,Gabi,homologacao,90,1,22.0
+2026-06-10,App Mobile,ios,Nico,homologacao,84,10,22.0
+2026-06-11,Pagamentos,boleto,Caio,homologacao,40,5,16.0
+2026-06-11,Cadastro,login,Bia,homologacao,43,2,13.0
+2026-06-11,,perfil,Tomás,producao,106,5,22.9
+2026-06-11,Cadastro,endereco,Tomás,homologacao,87,4,27.0
+2026-06-11,Busca,indexacao,Duda,homologacao,164,2,27.0
+2026-06-11,Busca,filtros,Lucas,homologacao,189,7,59.3
+2026-06-11,Busca,ranking,Lucas,homologacao,133,2,20.6
+2026-06-12,Pagamentos,estorno,Marina,homologacao,193,13,40.8
+2026-06-12,Pagamentos,boleto,Caio,homologacao,77,5,16.5
+2026-06-12,Busca,indexacao,Lucas,producao,173,5,49.6
+2026-06-12,App Mobile,android,Iara,homologacao,54,7,11.5
+2026-06-12,App Mobile,ios,Nico,homologacao,74,4,16.9
+2026-06-15,pagamentos,checkout,Marina,producao,67,3,18.5
+2026-06-15,PAGAMENTOS,boleto,Caio,homologacao,184,11,44.4
+2026-06-15,Busca,indexacao,Lucas,producao,105,3,19.5
+2026-06-15,Busca,ranking,Lucas,homologacao,215,7,55.4
+2026-06-15,App Mobile,android,Gabi,producao,114,11,38.2
+2026-06-16,Pagamentos,checkout,Marina,homologacao,212,10,83.8
+2026-06-16,PAGAMENTOS,estorno,Marina,producao,180,13,58.3
+2026-06-16,Busca,indexacao,Lucas,producao,185,8,59.1
+2026-06-16,Busca,filtros,Ana,homologacao,178,11,43.6
+2026-06-16,Busca,ranking,Lucas,homologacao,178,6,63.1
+2026-06-16,App Mobile,android,Nico,homologacao,155,13,35.6
+2026-06-16,App Mobile,ios,Nico,producao,120,5,45.0
+2026-06-17,Pagamentos,checkout,Caio,homologacao,180,15,71.2
+2026-06-17,Pagamentos,estorno,Marina,homologacao,120,6,23.2
+2026-06-17,Cadastro,perfil,Bia,homologacao,198,5,55.2
+17/06/2026,Cadastro,endereco,Tomás,homologacao,213,7,67.9
+2026-06-17,Busca,indexacao,Lucas,homologacao,120,9,45.5
+2026-06-18,pagamentos,checkout,Marina,homologacao,91,5,35.3
+2026-06-18,Pagamentos,estorno,Marina,homologacao,210,16,39.4
+2026-06-18,Pagamentos,boleto,Rafa,homologacao,215,16,39.0
+2026-06-18,Busca,indexacao,Lucas,homologacao,197,8,56.6
+2026-06-18,App Mobile,android,Iara,homologacao,109,10,16.6
+2026-06-19,Pagamentos,checkout,Marina,homologacao,201,17,67.1
+2026-06-19,Cadastro,login,Tomás,homologacao,219,11,73.0
+2027-06-19,Cadastro,endereco,Bia,homologacao,86,7,22.1
+2026-06-19,Busca,indexacao,Lucas,producao,92,5,21.0
+2026-06-19,App Mobile,android,Iara,homologacao,93,-8,30.6
+2026-06-19,App Mobile,ios,Gabi,producao,196,13,43.1
+2026-06-22,Pagamentos,estorno,Marina,homologacao,153,7,52.2
+2026-06-22,Cadastro,perfil,Bia,homologacao,204,7,59.9
+2026-06-22,Cadastro,endereco,Bia,homologacao,80,5,21.4
+2026-06-22,Busca,filtros,Lucas,producao,90,2,17.4
+22/06/2026,Busca,ranking,Lucas,producao,73,0,17.9
+2026-06-23,Pagamentos,estorno,Marina,homologacao,164,15,63.2
+2026-06-23,Pagamentos,boleto,Caio,homologacao,61,3,15.2
+2026-06-23,Cadastro,login,Tomás,producao,46,1,18.4
+2026-06-23,Cadastro,perfil,Bia,producao,196,7,58.9
+2026-06-23,Cadastro,endereco,Tomás,homologacao,139,3,43.8
+2026-06-23,Busca,indexacao,Lucas,producao,189,10,48.9
+23/06/2026,Busca,filtros,Lucas,producao,59,2,17.6
+2026-06-23,Busca,ranking,Lucas,homologacao,217,8,85.1
+2026-06-23,App Mobile,android,Nico,homologacao,188,18,57.7
+2026-06-23,App Mobile,ios,Nico,homologacao,139,9,26.4
+2026-06-24,Pagamentos,estorno,Caio,producao,102,9,37.5
+2026-06-24,Pagamentos,boleto,Caio,homologacao,66,2,11.8
+2026-06-24,Cadastro,perfil,Bia,homologacao,60,3,17.7
+2026-06-24,Busca,indexacao,Lucas,producao,204,5,78.1
+2026-06-24,Busca,filtros,Lucas,homologacao,125,1,47.6
+2026-06-24,Busca,ranking,Lucas,producao,96,4,29.8
+2026-06-24,App Mobile,android,Gabi,homologacao,177,14,60.9
+2026-06-24,App Mobile,ios,Nico,homologacao,57,3,19.0
+2026-06-25,Pagamentos,checkout,Rafa,homologacao,145,5,52.5
+2026-06-25,Pagamentos,estorno,Rafa,homologacao,120,11,43.0
+2026-06-25,Cadastro,login,Tomás,homologacao,87,3,33.1
+2026-06-25,Busca,filtros,Lucas,producao,40,2,8.3
+2026-06-25,Busca,ranking,Lucas,homologacao,92,1,28.9
+2026-06-26,Pagamentos,checkout,Marina,homologacao,169,4,48.2
+2026-06-26,Pagamentos,boleto,Caio,homologacao,83,7,25.0
+2026-06-26,Busca,filtros,Lucas,homologacao,192,6,40.0
+2026-06-26,App Mobile,android,Gabi,homologacao,75,9,12.8
+2026-06-29,Pagamentos,estorno,Marina,homologacao,104,4,23.4
+2026-06-29,CADASTRO,endereco,Bia,homologacao,200,3,33.2
+2026-06-29,Busca,filtros,Lucas,homologacao,70,3,14.1
+2026-06-29,Busca,ranking,Lucas,producao,52,0,16.5
+2026-06-29,App Mobile,ios,Gabi,producao,75,7,29.8
+2026-06-30,Pagamentos,checkout,Rafa,homologacao,114,6,37.0
+2026-06-30,Pagamentos,estorno,Marina,homologacao,206,10,58.0
+2026-06-30,Pagamentos,boleto,Rafa,producao,208,13,49.5
+2026-06-30,Cadastro,perfil,Tomás,homologacao,171,11,41.0
+2026-06-30,Cadastro,endereco,Tomás,homologacao,159,7,53.9
+2026-06-30,Busca,ranking,Lucas,homologacao,40,1,7.2
+2026-06-30,App Mobile,android,Iara,homologacao,46,7,13.2
+2026-06-30,App Mobile,ios,Gabi,homologacao,177,7,62.2
+2026-07-01,Pagamentos,boleto,Marina,producao,199,11,53.7
+2026-07-01,Cadastro,login,Bia,producao,111,2,42.3
+2026-07-01,Cadastro,perfil,Bia,producao,130,6,44.8
+2026-07-01,Busca,indexacao,Lucas,producao,178,10,50.4
+2026-07-01,Busca,filtros,Lucas,producao,87,6,18.2
+2026-07-01,Busca,ranking,Ana,producao,81,3,17.6
+2026-07-01,App Mobile,android,Iara,homologacao,145,15,29.6
+2026-07-01,App Mobile,ios,Gabi,homologacao,78,4,27.1
+02/07/2026,Pagamentos,checkout,Marina,homologacao,164,9,42.9
+2026-07-02,Pagamentos,estorno,Marina,homologacao,113,4,23.4
+2026-07-02,Cadastro,login,Bia,producao,98,2,20.1
+2026-07-02,Cadastro,perfil,Tomás,producao,186,5,61.7
+2026-07-02,Cadastro,endereco,Tomás,homologacao,100,2,38.4
+2026-07-02,Busca,indexacao,Lucas,producao,96,6,34.2
+2026-07-02,Busca,ranking,Lucas,homologacao,148,7,28.2
+2026-07-02,App Mobile,android,Iara,homologacao,162,10,35.4
+2026-07-02,App Mobile,ios,Nico,homologacao,121,15,26.5
+2026-07-03,Pagamentos,checkout,Caio,producao,153,7,37.1
+2026-07-03,Pagamentos,estorno,Caio,homologacao,184,11,44.0
+2026-07-03,Pagamentos,boleto,Caio,homologacao,42,6,10.6
+2026-07-03,Cadastro,perfil,Bia,homologacao,47,1,9.7
+2026-07-03,Busca,indexacao,Lucas,producao,65,5,17.6
+2026-07-03,App Mobile,android,Gabi,homologacao,128,10,31.5
+2026-07-03,App Mobile,ios,Nico,homologacao,143,6,56.8
+2026-07-06,Cadastro,endereco,Bia,homologacao,140,1,44.2
+2026-07-06,Busca,filtros,Lucas,homologacao,180,7,43.2
+2026-07-06,App Mobile,android,Iara,homologacao,149,19,43.1
+2026-07-06,App Mobile,ios,Gabi,producao,140,5,41.4
+2026-07-07,Pagamentos,checkout,Rafa,homologacao,85,6,17.3
+2026-07-07,Pagamentos,estorno,Rafa,homologacao,89,2,31.2
+2026-07-07,Pagamentos  ,boleto,Rafa,homologacao,96,4,19.6
+2026-07-07,Cadastro,perfil,Bia,producao,102,2,17.2
+2026-07-07,Cadastro,endereco,Bia,homologacao,163,9,42.9
+2026-07-07,Busca,indexacao,Lucas,producao,131,5,29.5
+2026-07-07,Busca,filtros,Lucas,homologacao,89,5,24.1
+2026-07-07,Busca,ranking,Ana,producao,60,2,23.4
+2026-07-07,App Mobile,ios,Iara,homologacao,159,14,46.9
+2026-07-08,Pagamentos,checkout,Marina,producao,178,9,27.2
+2026-07-08,Pagamentos,estorno,Rafa,homologacao,79,2,28.5
+2026-07-08,Pagamentos,boleto,Rafa,producao,203,8,43.9
+2026-07-08,Cadastro,login,Bia,homologacao,169,7,65.5
+2026-07-08,Busca,indexacao,Duda,producao,193,14,73.2
+2026-07-08,App Mobile,android,Iara,homologacao,86,5,29.3
+2026-07-08,App Mobile,ios,Iara,homologacao,187,13,47.2
+2026-07-09,Pagamentos,checkout,Rafa,homologacao,47,3,18.2
+2026-07-09,Pagamentos,estorno,Caio,homologacao,79,8,16.4
+2026-07-09,Pagamentos,boleto,Marina,homologacao,218,18,42.2
+2026-07-09,Cadastro,login,Bia,homologacao,87,4,26.7
+2026-07-09,Cadastro,perfil,Bia,producao,162,7,24.7
+2026-07-09,Busca,ranking,Duda,homologacao,96,7,36.4
+2026-07-09,App Mobile,android,Gabi,homologacao,157,13,42.5
+2026-07-09, App Mobile ,ios,Nico,homologacao,99,6,39.2
+2026-07-10,Pagamentos,checkout,Marina,homologacao,141,11,21.8
+2026-07-10,Cadastro,login,Bia,homologacao,108,2,27.9
+2026-07-10,Cadastro,perfil,Tomás,homologacao,71,3,18.6
+2026-07-10,Busca,indexacao,Lucas,homologacao,203,14,73.8
+10/07/2026,Busca,filtros,Duda,homologacao,187,13,62.6
+2026-07-10,,ranking,Duda,homologacao,158,14,42.7
+2026-07-10,App Mobile,android,Iara,homologacao,166,12,55.5
+2026-07-10,App Mobile,ios,Iara,homologacao,139,13,38.5
+2026-07-13,Pagamentos,checkout,Marina,homologacao,171,8,63.4
+2026-07-13,Pagamentos,estorno,Caio,homologacao,187,9,31.5
+2026-07-13,Pagamentos,boleto,Marina,homologacao,201,14,57.7
+2026-07-13,Cadastro,login,Tomás,producao,95,2,27.8
+2026-07-13, Cadastro ,perfil,Bia,homologacao,137,4,44.3
+2026-07-13,Cadastro,endereco,Bia,producao,80,2,15.5
+2026-07-13,Busca,indexacao,Duda,homologacao,131,8,46.8
+2026-07-13,App Mobile,android,Iara,homologacao,112,11,30.1
+2026-07-13,App Mobile,ios,Nico,homologacao,176,16,56.1
+2026-07-14,Pagamentos,checkout,Caio,homologacao,153,8,49.4
+2026-07-14,Pagamentos,boleto,Marina,homologacao,72,6,14.9
+2026-07-14,Squad Teste,login,Bia,homologacao,165,9,59.3
+2026-07-14,Cadastro,endereco,Bia,producao,92,3,15.6
+2026-07-14,Busca,filtros,Lucas,homologacao,174,19,28.7
+2026-07-15,Pagamentos,checkout,Rafa,producao,47,1,16.3
+2026-07-15,Pagamentos,boleto,Marina,homologacao,70,3,18.8
+2026-07-15,Cadastro,login,Tomás,producao,198,5,63.6
+2026-07-15,Cadastro,endereco,Tomás,producao,92,3,28.3
+2026-07-15,Busca,filtros,Lucas,homologacao,162,5,59.7
+2026-07-15,Busca,ranking,Lucas,homologacao,58,5,12.0
+2026-07-15,App Mobile,ios,Gabi,homologacao,86,5,31.8
+2026-07-16,Pagamentos,boleto,Marina,homologacao,46,1,11.9
+2026-07-16,Cadastro,login,Tomás,homologacao,69,2,14.5
+2026-07-16,Cadastro,perfil,Tomás,homologacao,196,13,33.5
+2026-07-16,Cadastro,endereco,Bia,homologacao,189,5,61.4
+2026-07-16,Busca,ranking,Lucas,producao,109,9,39.7
+2026-07-16,App Mobile,android,Iara,homologacao,203,13,67.5
+2026-07-17,Pagamentos,estorno,Marina,homologacao,124,5,30.9
+2026-07-17,Pagamentos,boleto,Caio,homologacao,206,17,76.4
+2026-07-17,Cadastro,login,Bia,homologacao,132,6,25.7
+2026-07-17,Cadastro,perfil,Tomás,homologacao,156,3,25.5
+2026-07-17,Busca,indexacao,Lucas,producao,127,7,40.8
+2026-07-17,Busca,filtros,Lucas,homologacao,88,8,28.0
+2026-07-17,Busca,ranking,Lucas,homologacao,127,9,46.3
+2026-07-17,App Mobile,android,Iara,homologacao,91,5,15.5
+2026-07-17,App Mobile,ios,Nico,producao,152,11,28.2
+2026-07-20,Pagamentos,estorno,Marina,homologacao,170,8,29.7
+2026-07-20,Pagamentos,boleto,Marina,homologacao,131,7,36.6
+2026-07-20,Cadastro,login,Tomás,producao,158,7,44.3
+2026-07-20,Cadastro,endereco,Tomás,homologacao,68,3,11.4
+2026-07-20,Busca,indexacao,Ana,producao,174,10,56.0
+2026-07-20,Busca,ranking,Lucas,homologacao,40,3,7.3
+21/07/2026,Pagamentos,checkout,Marina,homologacao,62,2,13.4
+2026-07-21,Pagamentos,boleto,Rafa,homologacao,153,12,46.8
+2026-07-21,Cadastro,login,Bia,producao,68,6,14.2
+2026-07-21,Busca,indexacao,Lucas,producao,74,4,13.4
+2026-07-21,Busca,filtros,Ana,producao,4,44,14.7
+2026-07-21,App Mobile,android,Iara,homologacao,105,5,35.8
+2026-07-22,Pagamentos,checkout,Marina,homologacao,171,7,58.7
+2026-07-22,Pagamentos,boleto,Marina,homologacao,87,3,26.4
+2026-07-22,Cadastro,login,Tomás,homologacao,138,3,26.3
+2026-07-22,Cadastro,perfil,Bia,homologacao,72,3,25.3
+2026-07-22,Busca,indexacao,Lucas,homologacao,88,9,15.5
+2026-07-22,App Mobile,android,Iara,homologacao,167,16,50.5
+2026-07-22,App Mobile,ios,Nico,homologacao,47,6,15.1
+2026-07-23,Pagamentos,boleto,Rafa,producao,140,4,38.3
+2026-07-23,Cadastro,login,Bia,homologacao,196,9,45.7
+2026-07-23,Busca,indexacao,Lucas,homologacao,205,13,79.4
+2026-07-23,Busca,filtros,Lucas,homologacao,208,16,65.0
+2026-07-23,BUSCA,ranking,Lucas,homologacao,45,2,11.1
+2026-07-23,App Mobile,android,Gabi,homologacao,80,7,15.7
+2026-07-24,Pagamentos,checkout,Caio,producao,46,4,18.3
+2026-07-24,Pagamentos,boleto,Rafa,homologacao,198,13,48.2
+2026-07-24,Cadastro,login,Bia,homologacao,77,4,19.2
+2026-07-24,Cadastro,endereco,Bia,homologacao,111,4,17.3
+2026-07-27,Pagamentos,estorno,Rafa,homologacao,204,18,66.0
+2026-07-27,CADASTRO,login,Tomás,homologacao,42,1,12.2
+2026-07-27,cadastro,endereco,Tomás,homologacao,73,2,25.7
+2026-07-27,Busca,filtros,Lucas,homologacao,93,8,32.7
+2026-07-27,Busca,ranking,Lucas,homologacao,201,18,48.3
+2026-07-27,App Mobile,android,Gabi,homologacao,220,14,67.7
+2026-07-28,Pagamentos,estorno,Caio,homologacao,82,3,24.2
+2026-07-28,Pagamentos,boleto,Rafa,homologacao,96,3,23.5
+2027-07-28,Busca,indexacao,Ana,producao,106,8,40.0
+2026-07-28,Busca,filtros,Lucas,homologacao,112,7,40.1
+2026-07-28,Busca,ranking,Lucas,homologacao,180,12,50.7
+2026-07-29,Pagamentos,estorno,Caio,homologacao,100,6,33.5
+2026-07-29,Pagamentos,boleto,Rafa,producao,125,5,38.9
+29/07/2026,Busca,filtros,Ana,homologacao,110,7,21.1
+2026-07-29,Busca,ranking,Lucas,producao,214,12,73.4
+2026-07-29,App Mobile,android,Nico,producao,114,9,19.7
+2026-07-30,Pagamentos,checkout,Rafa,homologacao,182,10,59.5
+2026-07-30,Cadastro,perfil,Tomás,producao,61,3,10.0
+2026-07-30,Cadastro,endereco,Tomás,homologacao,198,5,72.9
+2026-07-30,Busca,indexacao,Lucas,homologacao,111,13,28.9
+2026-07-30,Busca,filtros,Lucas,homologacao,165,13,29.0
+2026-07-30,Busca,ranking,Lucas,homologacao,185,15,69.0
+2026-07-30,App Mobile,android,Nico,producao,48,6,8.1
+2026-07-31,Pagamentos,checkout,Marina,homologacao,70,6,14.5
+2026-07-31,Pagamentos,estorno,Caio,homologacao,143,,49.6
+2026-07-31,Pagamentos,boleto,Caio,homologacao,175,8,60.6
+2026-07-31,Cadastro,login,Tomás,homologacao,155,6,32.7
+2026-07-31,Cadastro,endereco,Bia,homologacao,135,5,24.9
+31/07/2026,Busca,filtros,Ana,homologacao,50,2,9.7
+2026-07-31,Busca,ranking,Lucas,homologacao,219,16,56.7
+2026-07-31,App Mobile  ,ios,Iara,producao,41,3,11.6
+2026-08-03,Pagamentos  ,checkout,Caio,homologacao,63,5,24.2
+2026-08-03,Pagamentos,estorno,Marina,homologacao,68,1,20.0
+2026-08-03,Pagamentos,boleto,Rafa,homologacao,98,3,15.3
+2026-08-03,Cadastro,login,Tomás,homologacao,168,5,54.9
+2026-08-03,Cadastro,perfil,Tomás,producao,95,3,21.3
+2026-08-03,Busca,indexacao,Lucas,homologacao,220,19,84.0
+2026-08-03,Busca,ranking,Ana,homologacao,99,11,31.7
+2026-08-04,Pagamentos,checkout,Caio,homologacao,156,9,48.8
+2026-08-04,Pagamentos,boleto,Marina,homologacao,43,2,16.6
+2026-08-04,Cadastro,perfil,Bia,homologacao,170,6,41.2
+2026-08-04,Cadastro,endereco,Bia,homologacao,110,5,42.3
+2026-08-04,Busca,indexacao,Lucas,homologacao,107,8,40.1
+2026-08-04,App Mobile,ios,Nico,homologacao,120,7,24.7
+2027-08-05,Pagamentos,estorno,Marina,producao,96,4,34.0
+2026-08-05,Pagamentos,boleto,Marina,homologacao,131,4,52.3
+2026-08-05,Cadastro,login,Bia,homologacao,61,3,9.9
+2026-08-05,Cadastro,perfil,Bia,homologacao,42,1,10.9
+2026-08-05,Cadastro,endereco,Tomás,homologacao,205,6,37.9
+2026-08-05,Busca,indexacao,Lucas,homologacao,119,11,26.5
+2026-08-05,Busca,ranking,Lucas,producao,121,12,24.4
+2026-08-05,App Mobile,android,Gabi,homologacao,178,12,44.8
+2026-08-05,App Mobile,ios,Nico,homologacao,57,8,12.2
+2026-08-06,Pagamentos,checkout,Caio,homologacao,44,4,9.8
+2026-08-06,Pagamentos,estorno,Marina,producao,150,9,31.8
+2026-08-06,Pagamentos,boleto,Marina,homologacao,84,6,21.1
+2026-08-06,Cadastro,login,Bia,homologacao,60,2,10.4
+2026-08-06,Cadastro,perfil,Tomás,homologacao,205,6,48.9
+2026-08-06,Cadastro,endereco,Bia,homologacao,119,5,33.6
+2026-08-06,Busca,filtros,Lucas,homologacao,146,10,52.6
+2026-08-06,App Mobile,android,Iara,producao,104,8,38.1
+2026-08-07,Pagamentos,boleto,Caio,homologacao,42,1,15.3
+2026-08-07,Cadastro,login,Bia,producao,193,8,64.0
+2026-08-07,Cadastro,endereco,Bia,producao,129,3,46.1
+2026-08-07,Busca,indexacao,Lucas,homologacao,199,21,36.0
+2026-08-07,App Mobile,android,Iara,homologacao,138,16,51.5
+2026-08-07,App Mobile,ios,Iara,homologacao,100,12,31.3
+2026-08-10,Pagamentos,estorno,Rafa,homologacao,114,3,24.5
+10/08/2026,Cadastro,login,Bia,homologacao,216,3,67.2
+2026-08-10,Busca,indexacao,Duda,homologacao,178,11,48.4
+2026-08-10,Busca,filtros,Lucas,homologacao,138,12,42.4
+2026-08-10,App Mobile,android,Iara,homologacao,212,17,72.6
+2026-08-11,Pagamentos,checkout,Marina,homologacao,98,6,33.7
+2026-08-11,Pagamentos,estorno,Caio,homologacao,67,4,18.6
+2026-08-11,Cadastro,endereco,Tomás,homologacao,214,12,34.3
+2026-08-11,Busca,indexacao,Lucas,homologacao,46,5,8.4
+2026-08-11,Busca,filtros,Lucas,producao,82,5,29.5
+2026-08-11,Busca,ranking,Lucas,homologacao,124,10,24.2
+2026-08-11,App Mobile,ios,Iara,homologacao,116,9,39.6
+2026-08-12,Pagamentos,checkout,Caio,homologacao,153,8,34.0
+2026-08-12,Pagamentos,boleto,Caio,homologacao,197,11,43.5
+2026-08-12,Cadastro,perfil,Tomás,homologacao,68,2,12.0
+2026-08-12,Busca,indexacao,Lucas,homologacao,207,18,61.9
+2026-08-12,App Mobile,android,Gabi,homologacao,59,10,15.0
+2026-08-12,App Mobile,ios,Nico,homologacao,156,13,46.0
+2026-08-13,Pagamentos,estorno,Rafa,homologacao,220,9,56.5
+2026-08-13,Pagamentos,boleto,Marina,homologacao,56,4,0
+2026-08-13,Cadastro,login,Tomás,homologacao,151,8,59.4
+2026-08-13,Cadastro,perfil,Tomás,homologacao,67,2,15.0
+2026-08-13,Cadastro,endereco,Bia,homologacao,148,5,40.7
+2026-08-13,Busca,ranking,Lucas,homologacao,108,10,22.7
+2026-08-14,Pagamentos,estorno,Caio,producao,76,6,23.9
+2026-08-14,Pagamentos,boleto,Marina,homologacao,112,9,32.7
+2026-08-14,Cadastro,login,Bia,homologacao,84,2,18.2
+2026-08-14,Cadastro,perfil,Tomás,homologacao,45,2,16.1
+2026-08-14,Cadastro,endereco,Bia,producao,182,8,61.7
+2026-08-14,Busca,indexacao,Lucas,homologacao,26,192,49.2
+2026-08-14,Busca,filtros,Duda,homologacao,69,6,19.5
+2026-08-14,Busca,ranking,Lucas,homologacao,213,13,57.1
+2026-08-14,App Mobile,android,Nico,homologacao,215,17,42.7
+2026-13-01,App Mobile,ios,Iara,producao,80,9,16.0
+2026-08-17,Pagamentos,estorno,Marina,homologacao,177,13,40.3
+2026-08-17,Cadastro,login,Bia,homologacao,146,5,58.3
+2026-08-17, Cadastro ,perfil,Tomás,homologacao,178,4,32.0
+2026-08-17,Cadastro,endereco,Bia,homologacao,74,3,25.7
+2026-08-18,Pagamentos,checkout,Caio,producao,219,13,76.9
+2026-08-18,Cadastro,login,Bia,producao,44,1,15.5
+2026-08-18,Cadastro,perfil,Bia,homologacao,120,4,40.3
+2026-08-18,Cadastro,endereco,Tomás,homologacao,137,6,47.3
+2026-08-18,BUSCA,indexacao,Lucas,homologacao,144,14,27.8
+2026-08-18, Busca ,filtros,Lucas,homologacao,203,17,63.7
+2026-08-18,App Mobile,android,Gabi,homologacao,161,11,49.1
+2026-08-18,App Mobile,ios,Gabi,homologacao,174,15,66.6
+2026-08-19,Pagamentos,checkout,Caio,homologacao,74,1,12.2
+2026-08-19,Pagamentos,boleto,Marina,producao,147,8,38.4
+2026-08-19,Cadastro,perfil,Tomás,homologacao,135,5,35.0
+2026-08-19,Busca,indexacao,Lucas,homologacao,173,15,51.2
+2026-08-19,Busca,ranking,Lucas,producao,3,80,27.3
+2026-08-19,App Mobile,ios,Gabi,homologacao,70,4,19.8
+2026-08-20,Pagamentos,checkout,Marina,homologacao,103,5,24.1
+2026-08-20,Cadastro,login,Tomás,homologacao,111,6,41.5
+2026-08-20,Busca,indexacao,Lucas,producao,128,,25.4
+2026-08-20,App Mobile,android,Nico,producao,155,12,44.3
+2026-08-21,Cadastro,login,Tomás,homologacao,73,2,26.7
+2026-08-21,Cadastro,perfil,Tomás,homologacao,182,4,32.2
+2026-08-21,Cadastro,endereco,Tomás,producao,204,7,67.2
+2026-08-21,Busca,indexacao,Lucas,homologacao,182,22,56.6
+2026-08-21,Busca,filtros,Lucas,homologacao,85,13,28.5
+2026-08-21,Busca,ranking,Lucas,homologacao,144,12,23.7
+2026-08-21,App Mobile,android,Nico,homologacao,157,10,56.3
+2026-08-21,App Mobile,ios,Nico,homologacao,87,3,15.0
+2026-08-24,Pagamentos,estorno,Rafa,homologacao,59,5,14.4
+2026-08-24, Cadastro ,perfil,Tomás,producao,181,2,56.1
+2026-08-24,Busca,indexacao,Lucas,homologacao,179,11,52.1
+2026-08-24,Busca,filtros,Lucas,homologacao,214,14,60.5
+2026-08-24,Busca,ranking,Lucas,homologacao,67,7,25.2
+2026-08-24,App Mobile,android,Nico,homologacao,45,3,8.7
+2026-08-24,App Mobile,ios,Gabi,producao,42,3,12.4
+2026-08-25,Cadastro,login,Tomás,producao,90,2,19.9
+2026-08-25,Cadastro,perfil,Bia,producao,56,0,17.3
+2026-08-25,Cadastro,endereco,Bia,homologacao,51,2,13.4
+2026-08-25,Busca,indexacao,Lucas,producao,15,176,67.6
+2026-08-25,Busca,ranking,Lucas,homologacao,154,12,58.5
+2026-08-25,App Mobile,android,Nico,homologacao,175,16,34.0
+2026-08-26,Pagamentos,checkout,Marina,homologacao,138,9,33.4
+2026-08-26,Pagamentos,boleto,Marina,homologacao,132,6,34.7
+2026-08-26,Cadastro,login,Bia,homologacao,165,7,49.5
+2026-08-26,Cadastro,perfil,Tomás,homologacao,202,7,64.8
+2026-08-26,Busca,indexacao,Lucas,producao,5,110,30.8
+27/08/2026,Pagamentos,checkout,Caio,homologacao,154,9,53.0
+2026-08-27,Pagamentos,estorno,Marina,homologacao,69,3,17.7
+2026-08-27,Pagamentos,boleto,Marina,producao,113,7,23.7
+2026-08-27,Cadastro,perfil,Tomás,producao,190,5,73.0
+2026-08-27,Busca,indexacao,Lucas,homologacao,83,4,22.2
+2026-08-27,Busca,filtros,Lucas,homologacao,10,108,17.8
+2026-08-27,Busca,ranking,Lucas,producao,145,14,54.1
+2026-08-27,App Mobile,ios,Iara,homologacao,60,2,17.5
+2026-08-28,Pagamentos,checkout,Rafa,homologacao,123,8,20.2
+2026-08-28,Cadastro,login,Tomás,homologacao,183,8,66.6
+2026-08-28,Cadastro,perfil,Tomás,producao,216,13,82.6
+2026-08-28,Busca,indexacao,Lucas,producao,164,11,32.9
+2026-08-28,Busca,filtros,Lucas,homologacao,41,3,12.7
+2026-08-28,App Mobile,ios,Gabi,homologacao,170,12,39.3
+2026-08-31,Pagamentos,estorno,Rafa,producao,61,5,17.7
+2026-08-31,Cadastro,login,Tomás,homologacao,127,4,47.9
+2026-08-31,Cadastro,perfil,Bia,homologacao,180,6,31.4
+2026-08-31,Busca,filtros,Lucas,homologacao,172,14,26.4
+2026-08-31,App Mobile,ios,Iara,homologacao,206,11,60.7
+2026-09-01,Pagamentos,estorno,Rafa,homologacao,213,12,69.5
+2026-09-01,Cadastro,login,Bia,homologacao,73,4,11.8
+2026-09-01,Cadastro,perfil,Tomás,producao,164,7,61.5
+2026-09-01,Cadastro,endereco,Tomás,homologacao,60,0,21.1
+2026-09-01,App Mobile,ios,Nico,homologacao,161,17,50.7
+2026-09-02,Pagamentos,checkout,Marina,producao,58,5,22.5
+2026-09-02,Cadastro,perfil,Tomás,producao,113,3,42.8
+2026-09-02,Busca,indexacao,Ana,homologacao,124,13,32.3
+2026-09-02,Busca,filtros,Lucas,producao,161,8,59.4
+2026-09-03,Pagamentos,checkout,Marina,homologacao,100,8,24.0
+2026-09-03,Pagamentos,estorno,Rafa,producao,128,5,48.7
+03/09/2026,Pagamentos,boleto,Marina,homologacao,172,11,59.7
+2026-09-03,Cadastro,login,Tomás,homologacao,192,7,35.4
+2026-09-03,Cadastro,endereco,Tomás,producao,180,10,58.8
+2026-09-03,Busca,indexacao,Duda,producao,45,1,14.2
+2026-09-03,Busca,ranking,Duda,homologacao,72,4,16.5
+2026-09-03,App Mobile,android,Gabi,homologacao,116,8,21.4
+2026-09-04,Pagamentos,checkout,Marina,homologacao,130,6,44.8
+2026-09-04,Pagamentos,estorno,Rafa,homologacao,57,5,11.7
+2026-09-04,Cadastro,login,Bia,homologacao,153,4,23.2
+2026-09-04,Cadastro,perfil,Tomás,homologacao,95,5,38.0
+2026-09-04,Cadastro,endereco,Bia,homologacao,178,3,60.5
+2026-09-04,Busca,filtros,Lucas,homologacao,76,6,17.4
+2026-09-04,Busca,ranking,Lucas,homologacao,190,20,55.1
+2026-09-04,App Mobile,android,Gabi,homologacao,191,17,48.1
+2026-09-04,App Mobile,ios,Iara,homologacao,187,6,35.9
+2026-09-08,Pagamentos,estorno,Marina,homologacao,114,8,40.8
+2026-09-08,Pagamentos,boleto,Rafa,homologacao,127,2,40.7
+2026-09-08,Cadastro,endereco,Tomás,homologacao,192,6,71.6
+2026-09-08,Busca,indexacao,Lucas,homologacao,203,13,76.7
+2026-09-08,Busca,filtros,Lucas,homologacao,44,3,16.3
+2026-09-08,Busca,ranking,Duda,homologacao,152,16,37.8
+2026-09-08,App Mobile,android,Nico,homologacao,65,3,21.8
+2026-09-09,Pagamentos,checkout,Rafa,producao,88,2,26.6
+2026-09-09,Pagamentos,estorno,Marina,producao,145,4,52.3
+2026-09-09,Cadastro,perfil,Tomás,homologacao,81,7,25.2
+2026-09-09,Cadastro,endereco,Tomás,homologacao,46,6,0
+2026-09-09,Busca,indexacao,Lucas,producao,162,9,46.3
+2026-09-09,App Mobile,android,Iara,homologacao,77,4,19.3
+2026-09-09,App Mobile,ios,Gabi,producao,165,7,44.5
+2026-09-10,Pagamentos,estorno,Marina,producao,133,10,28.7
+2026-09-10,Busca,indexacao,Lucas,homologacao,205,17,39.3
+2026-09-10,Busca,filtros,Lucas,homologacao,20,164,32.3
+2026-09-10,Busca,ranking,Lucas,homologacao,5,78,28.8
+2026-09-10,App Mobile,android,Iara,homologacao,211,11,55.6
+2026-09-11,Pagamentos,estorno,Rafa,producao,69,-5,14.9
+2026-09-11,PAGAMENTOS,boleto,Rafa,homologacao,150,9,40.3
+2026-09-11,Cadastro,login,Bia,homologacao,57,7,0
+2026-09-11,Cadastro,perfil,Tomás,homologacao,215,5,54.6
+2026-09-11,Cadastro,endereco,Bia,homologacao,96,6,23.1
+2026-09-11,Busca,indexacao,Lucas,homologacao,116,9,27.6
+2026-09-11,App Mobile,ios,Iara,homologacao,202,11,31.5
+2026-09-14,Pagamentos,checkout,Marina,producao,207,11,49.3
+2026-09-14,Cadastro,perfil,Bia,producao,148,8,34.4
+2026-09-14,Cadastro,endereco,Bia,homologacao,156,7,49.7
+2026-09-14,Busca,indexacao,Lucas,homologacao,4,51,9.0
+2026-09-14,busca,filtros,Lucas,homologacao,155,18,26.9
+2026-09-14,App Mobile,android,Iara,homologacao,149,11,33.4
+2026-09-14,App Mobile,ios,Nico,homologacao,71,6,25.6
+2026-09-15,Pagamentos,boleto,Rafa,homologacao,162,11,25.3
+2026-09-15,cadastro,login,Tomás,producao,71,3,10.7
+2026-09-15,Cadastro,perfil,Tomás,producao,152,9,32.0
+2026-09-15,Busca,filtros,Lucas,producao,14,163,60.5
+2026-09-15,Busca,ranking,Lucas,homologacao,125,17,27.8
+2026-09-15,App Mobile,ios,Iara,homologacao,162,14,36.7
+2026-09-16,Pagamentos,estorno,Rafa,homologacao,213,15,59.7
+2026-09-16,Cadastro,perfil,Bia,homologacao,128,4,32.3
+2026-09-16,Busca,ranking,Duda,homologacao,167,18,51.5
+2026-09-16,App Mobile,android,Iara,homologacao,164,7,57.3
+2026-09-16,App Mobile,ios,Iara,producao,214,16,33.3
+2026-09-17,Pagamentos,estorno,Marina,homologacao,212,16,39.4
+2026-09-17,Pagamentos,boleto,Marina,homologacao,69,2,17.3
+2026-09-17,Cadastro,login,Bia,homologacao,114,7,27.4
+2026-09-17,Cadastro,endereco,Tomás,homologacao,203,7,43.2
+2026-09-17,Busca,indexacao,Lucas,homologacao,181,14,59.9
+2026-09-17,Busca,filtros,Lucas,producao,128,12,50.4
+2026-09-17,App Mobile,android,Iara,homologacao,153,13,58.9
+2026-09-18,Pagamentos,checkout,Marina,producao,,4,47.2
+ontem,Pagamentos,estorno,Caio,producao,61,3,20.4
+2026-09-18,Cadastro,login,Tomás,homologacao,190,9,68.9
+2026-09-18,Cadastro,perfil,Bia,homologacao,158,5,53.2
+2026-09-18,Busca,filtros,Duda,homologacao,151,6,39.6
+2026-09-18,Busca,ranking,Lucas,homologacao,114,7,23.0
+2026-09-18,App Mobile,ios,Gabi,producao,211,17,61.9
+2026-09-21,Pagamentos,estorno,Marina,homologacao,134,4,34.1
+2026-09-21,Pagamentos,boleto,Caio,homologacao,135,10,42.0
+2026-09-21,Cadastro,login,Tomás,producao,84,4,23.2
+2026-09-21,Cadastro,endereco,Tomás,producao,76,3,30.2
+2026-09-21,Busca,indexacao,Lucas,homologacao,71,6,27.4
+2026-09-21,Busca,filtros,Lucas,homologacao,79,10,18.2
+2026-09-21,Busca,ranking,Lucas,homologacao,209,17,41.2
+2026-09-21,App Mobile,android,Nico,producao,62,2,10.3
+2026-09-21,App Mobile,ios,Nico,producao,133,5,24.9
+2026-09-22,Cadastro,endereco,Tomás,homologacao,211,6,44.0
+2026-09-22,Busca,indexacao,Lucas,homologacao,88,4,29.6
+2026-09-22,Busca,filtros,Lucas,homologacao,201,15,78.4
+2026-09-22,Busca,ranking,Lucas,homologacao,126,9,43.9
+2026-09-22,App Mobile,ios,Iara,producao,55,6,16.5
+2026-09-23,Pagamentos,estorno,Caio,homologacao,49,2,13.8
+2026-09-23,Busca,indexacao,Lucas,homologacao,50,9,11.7
+2026-09-23,Busca,filtros,Lucas,homologacao,179,12,50.1
+2026-09-23,App Mobile,android,Iara,homologacao,105,7,16.5
+2026-09-24,Pagamentos,checkout,Marina,producao,169,13,41.3
+2026-09-24,Squad Teste,login,Tomás,homologacao,59,2,20.4
+2026-09-24,Cadastro,perfil,Tomás,homologacao,169,5,53.8
+2026-09-24,cadastro,endereco,Tomás,producao,160,6,28.6
+2026-09-24,Busca,indexacao,Lucas,homologacao,118,13,35.1
+2026-09-24,Busca,filtros,Ana,producao,144,16,36.3
+2026-09-24,App Mobile,ios,Nico,homologacao,199,15,65.2
+2026-09-25,Pagamentos,estorno,Marina,homologacao,125,9,38.8
+2026-09-25,Cadastro,login,Bia,homologacao,143,4,40.0
+2026-09-25,Cadastro,perfil,Tomás,homologacao,75,3,28.4
+2026-09-25,Busca,indexacao,Lucas,homologacao,212,15,60.4
+2026-09-25,Busca,ranking,Lucas,producao,114,11,40.8
+2026-09-25,App Mobile,android,Gabi,producao,74,8,21.4
+2026-09-25,App Mobile,ios,Nico,homologacao,193,8,42.7
+2026-09-28,Pagamentos,checkout,Caio,producao,180,12,67.5
+2026-09-28,Pagamentos,boleto,Caio,producao,172,11,33.2
+2026-09-28,Cadastro,login,Bia,producao,200,9,77.7
+2026-09-28,Cadastro,perfil,Tomás,homologacao,128,7,33.8
+2026-09-28,Cadastro,endereco,Tomás,homologacao,42,4,11.8
+28/09/2026,Busca,filtros,Lucas,homologacao,184,14,36.4
+2026-09-28,Busca,ranking,Lucas,homologacao,171,14,48.1
+2026-09-28,App Mobile,android,Iara,producao,111,6,27.4
+2026-09-29,Pagamentos,checkout,Caio,homologacao,112,7,24.6
+2026-09-29,Pagamentos,estorno,Marina,homologacao,188,14,59.5
+2026-09-29,Pagamentos,boleto,Marina,homologacao,137,3,35.3
+2026-09-29,Cadastro,login,Tomás,producao,94,2,17.5
+29/09/2026,Cadastro,perfil,Tomás,homologacao,54,2,20.8
+2026-09-29,Busca,indexacao,Lucas,homologacao,84,4,20.2
+2026-09-29,Busca,filtros,Lucas,homologacao,61,6,18.7
+2026-09-29,Busca,ranking,Lucas,producao,,8,29.0
+2026-09-29,App Mobile,android,Iara,producao,53,5,8.6
+2026-09-29,App Mobile,ios,Iara,homologacao,184,6,60.8
+2026-09-30,Pagamentos,boleto,Marina,producao,103,4,16.8
+2026-09-30,Cadastro,login,Bia,homologacao,215,10,51.1
+2026-09-30,Cadastro,perfil,Tomás,homologacao,140,8,25.3
+2026-09-30,Cadastro,endereco,Bia,homologacao,53,2,9.9
+2026-09-30,Busca,indexacao,Lucas,homologacao,48,0,14.7
+30/09/2026,Busca,ranking,Lucas,homologacao,65,5,20.3
+2026-09-30,App Mobile,android,Nico,homologacao,40,4,6.5
+2026-09-30,App Mobile,ios,Iara,producao,144,10,41.3
+2026-10-01,Pagamentos,estorno,Marina,producao,217,-6,41.0
+2026-10-01,Cadastro,perfil,Bia,homologacao,156,11,25.8
+2026-10-01,Cadastro,endereco,Bia,homologacao,128,4,25.7
+2026-10-01,Busca,indexacao,Lucas,homologacao,86,6,34.0
+2026-10-01,Busca,filtros,Lucas,producao,108,9,33.2
+2026-10-01,App Mobile,android,Nico,homologacao,101,7,19.3
+2026-10-01,App Mobile,ios,Iara,homologacao,69,6,26.6
+2026-10-02,Pagamentos,checkout,Caio,homologacao,186,9,50.8
+2026-10-02,Pagamentos,estorno,Marina,homologacao,45,3,12.4
+2026-10-02,Pagamentos,boleto,Caio,homologacao,78,3,16.9
+2026-10-02,Cadastro,perfil,Bia,homologacao,55,0,14.4
+2026-10-02,Busca,indexacao,Lucas,homologacao,4,92,35.5
+2026-10-02,Busca,filtros,Lucas,homologacao,45,3,7.3
+2026-10-02,App Mobile,android,Gabi,homologacao,50,4,17.9
+2026-10-05,Cadastro,endereco,Bia,homologacao,141,9,21.9
+2026-10-05,Busca,indexacao,Duda,homologacao,50,3,11.6
+2026-10-05,Busca,filtros,Lucas,homologacao,48,8,18.8
+2026-10-05,Busca,ranking,Lucas,homologacao,180,14,29.0
+2026-10-06,Pagamentos,checkout,Marina,homologacao,133,6,21.3
+2026-10-06,Pagamentos,estorno,Rafa,homologacao,178,5,35.4
+2026-10-06,Cadastro,perfil,Bia,homologacao,111,3,34.1
+2026-10-06,Busca,indexacao,Ana,producao,169,7,66.9
+2026-10-06,Busca,filtros,Ana,producao,183,18,52.6
+2026-10-07,Pagamentos,checkout,Rafa,homologacao,77,7,18.6
+2026-10-07,Pagamentos,estorno,Rafa,producao,95,6,23.1
+2026-10-07,Cadastro,login,Bia,producao,194,5,74.0
+2026-10-07,Cadastro,perfil,Bia,homologacao,156,7,57.7
+2026-10-07,Cadastro,endereco,Tomás,homologacao,71,2,20.0
+07/10/2026,Busca,indexacao,Duda,producao,202,17,78.8
+2026-10-07,App Mobile,android,Iara,homologacao,111,8,27.0
+2026-10-08,Pagamentos,checkout,Caio,homologacao,142,5,40.8
+2026-10-08,Pagamentos,estorno,Marina,producao,77,4,27.6
+2026-10-08,Pagamentos,boleto,Rafa,homologacao,169,6,61.4
+2026-10-08,Cadastro,perfil,Bia,homologacao,156,3,61.2
+2026-10-08,Busca,filtros,Ana,homologacao,170,14,62.4
+2026-10-08,Busca,ranking,Lucas,homologacao,204,21,63.6
+2026-10-09,Pagamentos,checkout,Rafa,homologacao,208,3,0
+2026-10-09,Pagamentos,estorno,Marina,producao,93,4,26.3
+2026-10-09,Cadastro,endereco,Bia,homologacao,67,4,21.6
+2026-10-09,Busca,indexacao,Duda,homologacao,83,6,30.0
+2026-10-09,Busca,filtros,Lucas,homologacao,208,17,39.6
+2026-10-09,Busca,ranking,Lucas,homologacao,189,15,68.7
+2026-10-13,Pagamentos,checkout,Caio,homologacao,206,8,39.4
+2026-10-13,Pagamentos,estorno,Marina,homologacao,111,5,40.5
+2026-10-13,Pagamentos,boleto,Rafa,homologacao,182,8,33.8
+2026-10-13,Cadastro,login,Tomás,producao,169,6,44.0
+2026-10-13,Cadastro,perfil,Tomás,homologacao,213,7,52.3
+2026-10-13,Busca  ,indexacao,Lucas,homologacao,100,10,32.9
+2026-10-13,Busca,filtros,Lucas,producao,205,25,67.4
+2026-10-13,App Mobile,ios,Iara,homologacao,57,4,22.3
+2026-10-14,Pagamentos,checkout,Caio,homologacao,46,1,12.3
+2026-10-14,Pagamentos,estorno,Rafa,homologacao,41,2,13.4
+2026-10-14,Pagamentos,boleto,Rafa,producao,79,3,20.1
+2026-10-14,Cadastro,login,Bia,producao,102,4,30.4
+2026-10-14,Cadastro,endereco,Bia,homologacao,120,3,0
+2026-10-14,Busca,indexacao,Lucas,producao,100,14,32.4
+2026-10-14,Busca,filtros,Lucas,homologacao,92,6,35.9
+2026-10-14,Busca,ranking,Lucas,homologacao,143,13,38.8
+15/10/2026,Pagamentos,checkout,Marina,homologacao,104,3,38.5
+2026-10-15,Pagamentos,estorno,Marina,homologacao,172,7,52.0
+2026-10-15,Pagamentos,boleto,Marina,producao,157,5,50.9
+2026-10-15,Cadastro,endereco,Bia,producao,109,3,31.0
+2026-10-15,App Mobile,ios,Nico,homologacao,55,4,19.0
+2026-10-16,Pagamentos,checkout,Rafa,homologacao,75,3,21.6
+2026-10-16,Pagamentos,estorno,Rafa,homologacao,174,7,66.4
+2026-10-16,Pagamentos,boleto,Rafa,homologacao,190,8,55.8
+2026-10-16,Cadastro,login,Tomás,homologacao,81,3,16.5
+2026-10-16,Cadastro,perfil,Bia,homologacao,203,7,61.8
+2026-10-16,Cadastro,endereco,Tomás,homologacao,111,6,36.7
+2026-10-16,Busca,filtros,Lucas,homologacao,207,19,69.0
+2026-10-16, Busca ,ranking,Lucas,homologacao,217,15,58.5
+2026-10-16,App Mobile,android,Nico,producao,44,3,17.3
+2026-10-16,App Mobile,ios,Nico,homologacao,116,6,36.2
+2026-10-19,Pagamentos,boleto,Caio,producao,101,5,39.8
+2026-10-19,Cadastro,login,Tomás,homologacao,57,3,22.6
+2026-10-19,Cadastro,perfil,Tomás,homologacao,48,2,18.2
+2026-10-19,Cadastro,endereco,Bia,homologacao,94,5,33.1
+2026-10-19,Busca,indexacao,Lucas,homologacao,189,19,60.5
+2026-10-19,Busca,ranking,Lucas,homologacao,199,13,68.2
+2026-10-20,Pagamentos,checkout,Rafa,producao,55,2,20.5
+2026-10-20,Pagamentos,estorno,Caio,homologacao,84,3,24.1
+2026-10-20, Cadastro ,login,Tomás,homologacao,104,4,32.5
+2026-10-20,Cadastro,endereco,Tomás,producao,66,3,11.9
+2026-10-20,Busca,filtros,Lucas,producao,102,6,24.8
+2026-10-20,App Mobile,ios,Gabi,homologacao,67,9,15.8
+2026-10-21,Pagamentos,checkout,Caio,homologacao,174,8,27.2
+2026-10-21,Pagamentos,estorno,Rafa,homologacao,115,11,19.3
+2026-10-21,Pagamentos,boleto,Caio,homologacao,181,11,70.4
+2027-10-21,Cadastro,login,Bia,homologacao,44,0,16.4
+2026-10-21,Cadastro,perfil,Bia,homologacao,98,2,17.4
+2026-10-21,Busca,indexacao,Lucas,homologacao,138,4,39.0
+2026-10-21,Busca,ranking,Ana,homologacao,115,8,18.4
+21/10/2026,App Mobile,ios,Nico,homologacao,49,3,16.9
+2026-10-22,Pagamentos,checkout,Marina,homologacao,190,6,64.7
+2026-10-22,Pagamentos,estorno,Rafa,homologacao,186,10,68.2
+2026-10-22,Pagamentos,boleto,Marina,homologacao,40,1,10.3
+2026-10-22,Cadastro,perfil,Bia,producao,158,7,27.6
+2026-10-22,Cadastro  ,endereco,Bia,homologacao,158,2,52.0
+2026-10-22,Busca,indexacao,Lucas,homologacao,162,18,40.5
+2026-10-22,Busca,filtros,Lucas,homologacao,191,20,36.5
+2026-10-22,Busca,ranking,Lucas,homologacao,141,9,45.7
+2026-10-22,App Mobile,android,Gabi,homologacao,203,16,64.2
+2026-10-22,App Mobile,ios,Iara,homologacao,114,6,33.0
+2026-10-23,Pagamentos,estorno,Caio,producao,119,10,33.4
+2026-10-23,Pagamentos,boleto,Marina,homologacao,99,5,27.3
+2026-10-23,Cadastro,perfil,Tomás,homologacao,40,3,15.1
+2026-10-23,Cadastro,endereco,Tomás,homologacao,110,4,21.2
+2026-10-23,Busca,indexacao,Lucas,homologacao,60,13,14.6
+2026-10-23,App Mobile,android,Iara,homologacao,45,1,12.4
+2026-10-26,Pagamentos,checkout,Caio,producao,99,4,31.8
+2026-10-26,Pagamentos,estorno,Rafa,homologacao,44,3,17.0
+2026-10-26,Cadastro,login,Bia,homologacao,190,13,71.6
+2026-10-26,Cadastro,perfil,Tomás,homologacao,98,2,33.8
+2026-10-26,Cadastro,endereco,Tomás,homologacao,210,10,73.0
+2026-10-26,Busca,indexacao,Lucas,homologacao,69,5,13.5
+2026-10-26,Busca,filtros,Ana,producao,148,18,42.6
+2026-10-26,Busca,ranking,Lucas,homologacao,150,12,50.8
+2026-10-26,App Mobile,ios,Iara,homologacao,79,8,17.5
+2026-10-27,Pagamentos,checkout,Caio,homologacao,78,4,27.6
+2026-10-27,Pagamentos,boleto,Marina,homologacao,116,3,17.5
+2026-10-27,Cadastro,perfil,Tomás,homologacao,89,2,34.4
+2026-10-27,Busca,indexacao,Duda,producao,177,10,46.8
+2026-10-27,Busca,filtros,Lucas,homologacao,140,10,32.0
+2026-10-27,Busca,ranking,Duda,homologacao,119,11,21.0
+2026-10-28,Pagamentos,checkout,Rafa,homologacao,138,11,45.2
+2026-10-28,Pagamentos,estorno,Rafa,producao,200,10,56.1
+2026-10-28,Pagamentos,boleto,Caio,homologacao,40,2,12.5
+2026-10-28,Cadastro,endereco,Tomás,homologacao,44,3,17.2
+2026-10-28,Busca,ranking,Lucas,producao,84,9,21.1
+2026-10-28,App Mobile,android,Nico,producao,157,18,44.3
+2026-10-29,Pagamentos,estorno,Rafa,homologacao,98,6,37.9
+2026-10-29,Pagamentos,boleto,Rafa,homologacao,61,2,21.6
+2026-10-29,Cadastro,login,Tomás,producao,47,3,8.8
+2026-10-29,Cadastro,perfil,Bia,homologacao,69,4,25.2
+2026-10-29,Busca,indexacao,Lucas,homologacao,59,3,15.8
+2026-10-29,Busca,filtros,Lucas,producao,114,5,30.1
+2026-10-29,Busca,ranking,Lucas,homologacao,54,3,11.8
+2026-10-29,App Mobile,android,Iara,homologacao,132,8,24.5
+2026-10-30,Pagamentos,checkout,Rafa,homologacao,82,1,15.1
+2026-10-30,Pagamentos,estorno,Caio,homologacao,101,4,21.4
+2026-10-30,Pagamentos,boleto,Caio,homologacao,82,4,30.7
+30/10/2026,Cadastro,perfil,Bia,homologacao,175,6,51.5
+2026-10-30,Busca,indexacao,Ana,homologacao,159,16,33.2
+2026-10-30,Busca,filtros,Duda,homologacao,118,10,27.1
+2026-10-30,App Mobile,ios,Gabi,homologacao,182,14,52.5
+2026-03-09,Pagamentos,checkout,Caio,homologacao,81,28,22.3
+2026-03-09,Pagamentos,boleto,Rafa,producao,144,36,47.4
+2026-03-10,Pagamentos,estorno,Rafa,homologacao,106,29,32.2
+2026-03-10,Pagamentos,boleto,Rafa,homologacao,106,38,39.0
+2026-03-11,Pagamentos,estorno,Marina,homologacao,81,31,22.3
+2026-03-12,Pagamentos,checkout,Rafa,homologacao,180,62,43.7
+2026-03-12,Pagamentos,boleto,Rafa,homologacao,41,7,13.5
+2026-03-13,Pagamentos,checkout,Marina,homologacao,129,49,29.9
+2026-03-13,Pagamentos,estorno,Marina,homologacao,100,38,33.3

@@ -1,0 +1,60 @@
+# Testa, regera tudo a partir do CSV bruto e confere que o que está no repositório
+# bate com o que o pipeline produz. Só então publica o painel no GitHub Pages.
+name: Testes e painel
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Dependências
+        run: python -m pip install -r requirements.txt -r requirements-dev.txt
+      - name: Testes
+        run: python -m pytest -q
+      - name: Pipeline
+        run: python -m qualidade.pipeline
+      - name: Dados versionados estão em dia
+        run: |
+          if ! git diff --exit-code -- site/dados.js powerbi/; then
+            echo "::error::site/dados.js ou powerbi/ desatualizados. Rode: python -m qualidade.pipeline"
+            exit 1
+          fi
+
+  publicar:
+    needs: testes
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

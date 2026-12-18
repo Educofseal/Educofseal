@@ -1,0 +1,140 @@
+:root {
+  color-scheme: light;
+  --fundo: #f4f4f1;
+  --superficie: #fcfcfb;
+  --linha: #e4e3de;
+  --grade: #ecebe7;
+  --texto: #0b0b0b;
+  --texto-2: #52514e;
+  --texto-3: #7a7974;
+  --s1: #2a78d6; /* Pagamentos */
+  --s2: #eb6834; /* Cadastro */
+  --s3: #1baf7a; /* Busca */
+  --s4: #eda100; /* App Mobile */
+  --bruto: #a3a29c;
+  --bom: #0ca30c;
+  --serio: #ec835a;
+  --critico: #d03b3b;
+  --bom-texto: #006300;
+  --critico-texto: #b02a2a;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --fundo: #121211;
+    --superficie: #1a1a19;
+    --linha: #2c2c2a;
+    --grade: #262624;
+    --texto: #f0efec;
+    --texto-2: #c3c2b7;
+    --texto-3: #8f8e86;
+    --s1: #3987e5;
+    --s2: #d95926;
+    --s3: #199e70;
+    --s4: #c98500;
+    --bruto: #6b6a65;
+    --bom-texto: #4cc94c;
+    --critico-texto: #ef7d7d;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --fundo: #121211; --superficie: #1a1a19; --linha: #2c2c2a; --grade: #262624;
+  --texto: #f0efec; --texto-2: #c3c2b7; --texto-3: #8f8e86;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --bruto: #6b6a65;
+  --bom-texto: #4cc94c; --critico-texto: #ef7d7d;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font: 400 16px/1.55 Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--s1); }
+code { font-family: var(--mono); font-size: 0.88em; }
+.largura { width: min(1040px, 100% - 32px); margin: 0 auto; }
+
+.topo { border-bottom: 1px solid var(--linha); background: var(--superficie); }
+.topo .largura { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+.marca { font: 500 0.9rem var(--mono); }
+.topo a { font-size: 0.9rem; }
+
+.abertura { padding: 56px 0 24px; }
+.sobretitulo { font: 500 0.78rem var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--texto-3); }
+h1 { font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.1; letter-spacing: -0.025em; margin: 12px 0 16px; max-width: 22ch; }
+.lede { font-size: 1.15rem; color: var(--texto-2); max-width: 62ch; }
+.lede b { color: var(--texto); }
+
+.numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 32px; }
+.numero { background: var(--superficie); border: 1px solid var(--linha); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 2px; }
+.numero .rotulo { font-size: 0.85rem; color: var(--texto-2); }
+.numero strong { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.numero .nota { font-size: 0.82rem; color: var(--texto-3); }
+.numero.destaque { border-color: var(--s1); }
+
+.bloco { background: var(--superficie); border: 1px solid var(--linha); border-radius: 14px; padding: 24px; margin-top: 16px; }
+.bloco-cabeca h2 { font-size: 1.25rem; letter-spacing: -0.01em; }
+.bloco-cabeca p { color: var(--texto-2); margin-top: 4px; max-width: 70ch; font-size: 0.95rem; }
+
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 16px 0 4px; font-size: 0.85rem; color: var(--texto-2); }
+.legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda i { display: inline-block; }
+.traco { width: 16px; height: 2px; border-radius: 2px; background: var(--cor); }
+.quadro { width: 10px; height: 10px; border-radius: 3px; background: var(--cor); }
+.ponto { width: 10px; height: 10px; border-radius: 50%; }
+.ponto-bruto { background: var(--bruto); }
+.ponto-validado { background: var(--s1); }
+
+.grafico { position: relative; margin-top: 8px; }
+.grafico svg { display: block; width: 100%; height: auto; overflow: visible; }
+.grafico text { font: 12px Inter, system-ui, sans-serif; fill: var(--texto-2); }
+.grafico .eixo { fill: var(--texto-3); font-variant-numeric: tabular-nums; }
+.grafico .forte { fill: var(--texto); font-weight: 600; }
+.grafico .grade { stroke: var(--grade); stroke-width: 1; }
+.grafico .base { stroke: var(--linha); stroke-width: 1; }
+.grafico .mira { stroke: var(--texto-3); stroke-width: 1; }
+
+.dica {
+  position: fixed; z-index: 10; pointer-events: none;
+  background: var(--superficie); color: var(--texto);
+  border: 1px solid var(--linha); border-radius: 10px;
+  box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.25);
+  padding: 10px 12px; font-size: 0.85rem; min-width: 170px; max-width: 280px;
+}
+.dica b { display: block; margin-bottom: 4px; }
+.dica .linha { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+.dica .linha span:first-child { display: inline-flex; align-items: center; gap: 6px; color: var(--texto-2); }
+.dica .linha i { width: 10px; height: 2px; background: var(--cor); }
+.dica .num { font-variant-numeric: tabular-nums; font-weight: 600; }
+.dica .exemplo { font-family: var(--mono); font-size: 0.78rem; color: var(--texto-2); }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.92rem; font-variant-numeric: tabular-nums; margin-top: 12px; }
+th, td { text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--linha); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { font-weight: 500; color: var(--texto-3); font-size: 0.8rem; }
+td .marcador { display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--cor); margin-right: 8px; vertical-align: -1px; }
+.rolavel { overflow-x: auto; }
+.tabela-alt { margin-top: 12px; }
+.tabela-alt summary { cursor: pointer; color: var(--s1); font-size: 0.9rem; }
+
+.status { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; }
+.status svg { width: 14px; height: 14px; }
+.status.piorou { color: var(--critico-texto); }
+.status.melhorou { color: var(--bom-texto); }
+.status.estavel { color: var(--texto-2); }
+
+.como ol { margin: 12px 0 0 20px; display: grid; gap: 8px; color: var(--texto-2); }
+.como b { color: var(--texto); }
+.aviso { margin-top: 14px; font-size: 0.85rem; color: var(--texto-3); }
+
+footer { height: 48px; }
+
+@media (max-width: 720px) {
+  .numeros { grid-template-columns: 1fr; }
+  .numero strong { font-size: 1.8rem; }
+  .bloco { padding: 18px 16px; }
+  .abertura { padding-top: 36px; }
+}
