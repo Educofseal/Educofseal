@@ -297,6 +297,7 @@ abertura();
 legendaMensal();
 tendencia();
 desenhar();
+document.documentElement.classList.remove("montando");
 let pendente;
 new ResizeObserver(() => {
   cancelAnimationFrame(pendente);
